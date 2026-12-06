@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models</h1>
+      <h2>Abstract (EN)</h2>
+      <p>World Action Models (WAMs) scale well because their world model learns future prediction from large video corpora and an inverse dynamics action expert turns the imagined future into actions. Every action is decoded from the imagined future, so the world model must imagine futures that the action expert can execute. We refer to this as aligning imagination to action. However, offline training and most existing post-training supervise the world model with recorded observations and thereby align imagination to observation. Such supervision makes the imagined future similar to the recorded observation but does not tell the world model whether the action expert can execute this future. To address this supervision mismatch, we propose Self-Imagination Post-Training (SIP), which aligns imagination to action by supervising the world model with the futures it imagined in successful rollouts. The action expert has already decoded these futures into actions that completed the task, so they give the world model direct feedback on its own imagination. SIP selects them with one binary success label per rollout, fits the world model to them with its native flow-matching objective, and keeps the action expert frozen. We evaluate SIP on both simulation benchmarks and real-world scenarios, where it achieves high task success, generalizes across diverse perturbations, and supports reliable deployment on real robots.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>世界动作模型（WAMs）具有良好的扩展性，因为其世界模型能从大规模视频语料中学习未来预测，而逆动力学动作专家则将想象出的未来转化为动作。每个动作都从想象出的未来中解码而来，因此世界模型必须想象出动作专家能够执行的未来。我们将此称为将想象对齐到行动。然而，离线训练和大多数现有的后训练方法使用记录观测来监督世界模型，从而将想象对齐到观测。这种监督使想象出的未来类似于记录观测，但并未告诉世界模型动作专家能否执行该未来。为了解决这种监督不匹配问题，我们提出了自想象后训练（SIP），它通过使用世界模型在成功 rollout 中想象出的未来来监督世界模型，从而将想象对齐到行动。动作专家已将这些未来解码为完成任务的行动，因此它们为世界模型提供了关于其自身想象的直接反馈。SIP 使用每次 rollout 的二值成功标签来选择这些未来，以其原生流匹配目标将世界模型拟合到这些未来，并保持动作专家冻结。我们在仿真基准和真实世界场景中评估了 SIP，它实现了高任务成功率，能够泛化到各种扰动，并支持在真实机器人上的可靠部署。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

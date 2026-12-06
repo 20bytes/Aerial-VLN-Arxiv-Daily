@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Learning robot dexterity from human hand-object interaction remains a central challenge. Physics-based tracking makes human demonstrations executable, yet most trackers rely on reinforcement learning, whose compute grows with data, while exact simulator gradients vanish or explode at contact. We introduce Toccata, a generalist dexterous hand-object tracking policy learned through world-model gradients. Learning through contact needs informative gradients before and during contact; a learned world model provides them by smoothing contact. Toccata realizes this insight with an object-conditioned world model that moves objects only through predicted contact wrenches, plus signed-distance guidance before contact. We further introduce a phase-resolved gradient diagnostic and a randomized-dynamics evaluation on 1,944 trajectories. Experiments show model gradients aligned with the simulator in every contact phase, higher success than PPO with up to 28x less compute, 72x faster fine-tuning, and the potential for zero-shot generalization, which improves with more data. Finally, swapping these gradients for PPO on the same world model loses 19 percentage points.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>从人类手-物体交互中学习机器人灵巧性仍然是一个核心挑战。基于物理的跟踪使人类演示变得可执行，然而大多数跟踪器依赖强化学习，其计算量随数据增长，而精确的模拟器梯度在接触处会消失或爆炸。我们介绍了Toccata，一种通过世界模型梯度学习的通用灵巧手-物体跟踪策略。通过接触学习需要在接触前和接触期间有信息丰富的梯度；学习到的世界模型通过平滑接触来提供这些梯度。Toccata通过一个以物体为条件的世界模型实现了这一见解，该模型仅通过预测的接触力旋量移动物体，并在接触前加上符号距离引导。我们进一步引入了相位分辨梯度诊断和在1,944条轨迹上的随机动力学评估。实验表明，模型梯度在每个接触阶段都与模拟器对齐，成功率高于PPO，计算量减少高达28倍，微调速度快72倍，并具有零样本泛化的潜力，且随着数据增多而改善。最后，在同一个世界模型上将这些梯度换成PPO会损失19个百分点。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>
