@@ -20,11 +20,11 @@
 <body>
   <div class="wrap">
     <div class="card">
-      <h1>Exploration through Splicing</h1>
+      <h1>Exploration through Splicing&lt;br&gt;通过拼接进行探索&lt;br&gt;[摘要](abstracts/2612.06076.html)</h1>
       <h2>Abstract (EN)</h2>
-      <p>Generative robot policies and planners are fit to demonstrations, so sampling them mostly returns paths close to the ones they were shown, even when other valid paths would serve the task better. We propose splicing, a training-free operator that cuts several sampled paths where they meet and joins the pieces into new paths that the model never sampled. Splicing comes with a small algebra that keeps every joined path executable (matching poses, velocities and gripper states, and closing the residual gap at the seam), exact graph searches that select the fewest-step or the most-progress recombination, and a smoothing operator for the abrupt speed changes that seams introduce. We apply the same operator to a vision-language-action model, a world-model planner and two diffusion planners. On $π_{0.5}$ RoboCasa, the time-optimal splice with smoothing raises success by 5.6 percentage points (95\% CI $\pm$3.7) and shortens successful episodes by 31\%. On the giant PointMaze of OGBench, splicing the diffusion planner&#x27;s own segments under its own score raises success by 11.3 points (95\% CI $\pm$5.5), and the gain persists when four times as many candidates are sampled. On arm motion planning among unseen obstacles, splicing 100 diffusion samples solves 13.3 points more problems than the best of the same samples (95\% CI $\pm$5.8) and loses none. Because splicing acts on the path, it composes with methods that act on the timing of a path, such as training-free speed-up: splicing before a speed-up raises success by up to 8.5 points (95\% CI $\pm$3.8), against 5.9 for the speed-up alone, and shortens successful episodes by a further 15\% to 20\%. Where the candidates differ little, as among the final elites of a world-model planner, the gains are smaller (up to 2.3 points, 95\% CI $\pm$2.2).</p>
+      <p>Abstract not available.</p>
       <h2>摘要 (ZH)</h2>
-      <p>生成式机器人策略和规划器拟合于演示，因此采样它们大多会返回接近所展示路径的路径，即使其他有效路径更适合该任务。我们提出拼接，一种免训练算子，在多个采样路径相遇处切割它们，并将片段连接成模型从未采样的新路径。拼接附带一个小型代数，保持每条连接路径可执行（匹配姿态、速度和夹爪状态，并闭合接缝处的残余间隙），精确图搜索选择最少步数或最大进展的重组，以及一个平滑算子处理接缝引入的突然速度变化。我们将同一算子应用于视觉-语言-动作模型、世界模型规划器和两个扩散规划器。在$π_{0.5}$ RoboCasa上，时间最优拼接加平滑将成功率提高5.6个百分点（95%置信区间±3.7），并将成功回合缩短31%。在OGBench的巨大PointMaze上，在自身评分下拼接扩散规划器自身的片段将成功率提高11.3个百分点（95%置信区间±5.5），并且当采样四倍候选时增益仍然存在。在未见障碍物中的机械臂运动规划中，拼接100个扩散样本比相同样本中的最佳者多解决13.3个百分点的问题（95%置信区间±5.8），且无损失。因为拼接作用于路径，它与作用于路径时序的方法（如免训练加速）组合：在加速前拼接将成功率提高多达8.5个百分点（95%置信区间±3.8），而仅加速为5.9，并将成功回合进一步缩短15%至20%。在候选差异很小的地方，如世界模型规划器的最终精英中，增益较小（最多2.3个百分点，95%置信区间±2.2）。</p>
+      <p>未生成（可稍后重试翻译）</p>
       <p><a href="../index.html">← Back</a></p>
     </div>
   </div>
