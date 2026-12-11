@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Despite rapid progress in indoor vision-and-language navigation (VLN), its aerial counterpart remains more challenging and underexplored. Unmanned aerial vehicles (UAVs) must interpret free-form instructions and traverse kilometer-scale outdoor environments. Existing UAV-VLN methods often fail to fully exploit contextual signals across modality, time, and prior experience. This limitation manifests in three aspects: predominant reliance on RGB-only inputs, discrete-frame inputs unable to capture temporal dynamics, and lack of episodic memory. To this end, we propose STEMFly, a unified framework grounded in Sensor signals, Temporal diversity, and Episodic Memory. Our framework remedies the above shortcomings with tailored designs. We first incorporate multimodal sensor cues and embed them into semantically grounded language representations to break the reliance on pure RGB inputs. We then select informative observations based on visual diversity to construct temporally enriched sequences and capture underlying temporal dynamics. Finally, we introduce episodic memory retrieval to verify navigation results and produce more reliable termination judgments. Beyond methodological advances, we address systematic annotation inconsistencies in the OpenUAV benchmark and release an updated evaluation protocol. Evaluated on the original OpenUAV benchmark, our approach surpasses the prior state-of-the-art TravelUAV, yielding absolute gains of 7.89% in Success Rate (SR) and 6.32% in Success Weighted by Path Length (SPL), alongside a navigation error reduction of 9.25 meters on the full Test Unseen Object split. Consistent performance improvements are further validated on our rectified benchmark. These results highlight that holistic contextual grounding integrating multimodal sensing, temporal modeling, and episodic memory is essential for advancing UAV-VLN performance.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>尽管室内视觉与语言导航（VLN）取得了快速进展，但其空中对应领域仍然更具挑战性且探索不足。无人机（UAV）必须解释自由形式的指令并穿越公里级的户外环境。现有的无人机VLN方法往往未能充分利用跨模态、时间和先验经验的上下文信号。这一局限体现在三个方面：主要依赖仅RGB输入、离散帧输入无法捕捉时间动态、缺乏情景记忆。为此，我们提出了STEMFly，一个基于传感器信号、时间多样性和情景记忆的统一框架。我们的框架通过定制设计弥补了上述不足。我们首先引入多模态传感器线索，并将其嵌入语义接地的语言表示中，以打破对纯RGB输入的依赖。然后，我们基于视觉多样性选择信息丰富的观察，构建时间丰富的序列并捕捉潜在的时间动态。最后，我们引入情景记忆检索来验证导航结果并产生更可靠的终止判断。除了方法上的进步，我们还解决了OpenUAV基准中的系统注释不一致问题，并发布了更新的评估协议。在原始OpenUAV基准上评估，我们的方法超越了先前最先进的TravelUAV，在成功率（SR）上绝对提升7.89%，在路径长度加权成功率（SPL）上提升6.32%，同时在完整的测试未见对象分割上导航误差减少了9.25米。在我们修正后的基准上也验证了持续的性能改进。这些结果突出表明，整合多模态传感、时间建模和情景记忆的整体上下文接地对于提升无人机VLN性能至关重要。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-conditioned control. We present WarpGeo-VLA, which combines VLA instruction understanding with geometric prediction and action refinement. To support future prediction under large UAV viewpoint changes, we use current depth and a VLA motion proposal to warp the observed RGB image into a candidate future view. A shared geometric backbone estimates current depth and processes the warped view together with instruction-conditioned action tokens transferred from the VLA. The future stream jointly predicts depth and updates these tokens to generate a refined action chunk. Joint action and depth supervision connects instruction-conditioned control with future geometric reasoning. On UAV-Flow-Sim, WarpGeo-VLA achieves 83.88% overall SR and 82.34% mean SR, outperforming the previous state-of-the-art method WorldVLN by 5.86 and 8.96 percentage points, respectively. On IndoorUAV-VLA, it achieves 61.13% SR and 21.28% NDTW, improving over WorldVLN by 19.37 and 7.80 points, respectively. Ablations and qualitative analyses support the benefits of geometric prediction and action refinement, while training curves show faster convergence.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>语言引导的无人机导航需要将指令与三维运动及其视觉后果联系起来。视觉-语言-行动模型（VLA）和世界行动模型（WAM）通常将空间结构隐含化，而几何基础模型（GFM）编码了空间知识，但缺乏用于任务条件控制的视觉-指令先验。我们提出了WarpGeo-VLA，它将VLA的指令理解与几何预测和动作细化相结合。为了支持无人机大视角变化下的未来预测，我们利用当前深度和VLA运动提议将观测到的RGB图像扭曲为候选的未来视图。共享的几何主干网络估计当前深度，并处理扭曲视图以及从VLA转移来的指令条件动作令牌。未来流联合预测深度并更新这些令牌，以生成细化的动作块。联合动作和深度监督将指令条件控制与未来几何推理联系起来。在UAV-Flow-Sim上，WarpGeo-VLA达到了83.88%的整体成功率（SR）和82.34%的平均SR，分别比之前最先进的方法WorldVLN高出5.86和8.96个百分点。在IndoorUAV-VLA上，它达到了61.13%的SR和21.28%的NDTW，分别比WorldVLN提高了19.37和7.80个百分点。消融实验和定性分析支持了几何预测和动作细化的优势，而训练曲线显示了更快的收敛速度。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

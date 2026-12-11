@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>From My Robot to Yours: Turning Local Experience into Transferable Robot Skills</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost ($0.88 vs. $192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>机器人开发者在实现和调试任务时积累了宝贵经验。要将这些经验迁移到新的 embodiment、相机或场景中，基于学习的方法通常需要新数据和重新训练模型权重。相反，我们研究编码智能体能否将这些经验提炼为显式的任务技能，使另一个智能体无需新数据或重新训练即可适应不同的机器人。为了验证这一可能性，我们引入了 OpenSauce，一个框架和共享平台，它将平台无关的任务技能与平台绑定的环境 MCP（告诉智能体如何操作每个平台的接口）分离。我们在八个仿真平台和两个真实机器人 embodiment 上评估 OpenSauce 在 sim-to-sim、sim-to-real 和 real-to-real 迁移中的表现。相对于从头开发，技能将适应时间减少了 33.5-46.5%，token 使用量减少了 29.8-47.7%，并将 sim-to-sim 中的平均测试成功率从 41.1% 提高到 93.3%，sim-to-real 中从 30.0% 提高到 89.4%，real-to-real 迁移中从 30.0% 提高到 94.4%。与代表性的视觉-语言-动作模型和世界动作模型相比，OpenSauce 在不同平台间的迁移效果更好（平均成功率 100% 对最高 61.3%），在场景扰动下的泛化能力更强（83.3% 对最高 70.7%），且无需演示或 GPU 训练，适应成本降低超过 100 倍（$0.88 对 $192）。此外，一个低成本的开源权重模型可以以低 73.9% 的成本适应提炼后的技能，同时基本保持测试成功率。我们还观察到，模型训练中熟悉的选择，例如何时停止、跨任务联合学习和示例顺序，会影响提炼中的成本和迁移。这些结果表明，显式技能是模型权重的有前景的补充。我们将 OpenSauce 作为开源机器人技能平台发布，并鼓励社区探索从权重到技能的这一转变。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

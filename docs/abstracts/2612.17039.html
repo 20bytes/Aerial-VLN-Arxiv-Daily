@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>A Ray-Tracing GPU Simulator Calibrated Through LLM Agents</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Real-time ray tracing has turned the GPU&#x27;s ray-tracing (RT) hardware into an active topic of architecture research. Vulkan-Sim, the public cycle-level simulator of Vulkan ray tracing, made much of this research possible. Since 2023, at least six papers at major architecture conferences have built on it. However, its RT unit models hardware that NVIDIA does not document. Thus, its users cannot tell how closely each mechanism follows a real GPU. Its standard workloads also come from LumiBench, a fixed set of static scenes simplified to run on Vulkan-Sim.   We present ArcoSim, a ray-tracing GPU simulator built on Vulkan-Sim and calibrated against a real GPU. With our path tracer for glTF, ArcoSim simulates multi-frame animated graphics applications. Its functional model follows the Vulkan specification, so it traces as many rays as the GPU, to within 0.3% on average.   For the timing model, we target an NVIDIA RTX 3070 Ti Laptop GPU as a case study, measure its RT pipeline with microbenchmarks and model the mechanisms they reveal. The measurements suggest that the RT core takes individual rays from many warps and that pairs of streaming multiprocessors (SMs) share a resource that limits traversal. We calibrate ArcoSim in a loop in which large language model (LLM) agents propose model changes and diagnose errors. We test each change on private workloads withheld from them. To our knowledge, ArcoSim&#x27;s RT unit is the first built from measurements of a commercial RT core and validated against it.   Our evaluation shows that on LumiBench at 128x128, Vulkan-Sim with this GPU&#x27;s public specifications has an average frame-cycle error of 270%, compared to 16.5% for ArcoSim. ArcoSim is 7.8x faster, which makes larger frames practical. At 256x256, its average error is 7.2% on 57 public glTF scenes from LumiBench, 3D model collections and games, and 4.4% on an animated scene of 30 frames.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>实时光线追踪使GPU的光线追踪（RT）硬件成为架构研究的热点。Vulkan-Sim作为Vulkan光线追踪的公开周期级模拟器，推动了大量相关研究。自2023年以来，至少六篇主要架构会议论文基于它展开。然而，其RT单元建模的硬件NVIDIA并未公开文档，因此用户无法判断各机制与真实GPU的接近程度。其标准工作负载也来自LumiBench——一组为在Vulkan-Sim上运行而简化的固定静态场景。我们提出ArcoSim，一个基于Vulkan-Sim构建并针对真实GPU校准的光线追踪GPU模拟器。借助我们的glTF路径追踪器，ArcoSim可模拟多帧动画图形应用。其功能模型遵循Vulkan规范，因此其光线追踪数量与GPU平均误差在0.3%以内。对于时序模型，我们以NVIDIA RTX 3070 Ti Laptop GPU为案例，通过微基准测试测量其RT流水线并建模所揭示的机制。测量表明RT核心从多个warp中提取单独光线，且成对的流多处理器（SM）共享一个限制遍历的资源。我们在循环中校准ArcoSim，其中大语言模型（LLM）智能体提出模型更改并诊断错误。我们在对其保密的私有工作负载上测试每项更改。据我们所知，ArcoSim的RT单元是首个基于商用RT核心测量构建并针对其验证的。评估显示，在128x128的LumiBench上，使用该GPU公开规格的Vulkan-Sim平均帧周期误差为270%，而ArcoSim为16.5%。ArcoSim快7.8倍，使更大帧变得可行。在256x256下，其在LumiBench的57个公开glTF场景（来自3D模型集合和游戏）上的平均误差为7.2%，在30帧的动画场景上为4.4%。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Asynchronous Sim-Real Co-training for On-Policy Robot Learning with Limited Real Hardware</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Improving an already capable robot policy through online interaction is challenging when only a single physical robot is available. While simulation can supply parallel rollouts, physical collection is slow and intermittently interrupted by resets and operator feedback, complicating PPO-style fine-tuning that requires both real-world grounding and fresh on-policy data. We present Asynchronous Sim-Real Co-training (ASRC), a framework that enables continuous, on-policy sim-real learning under limited real hardware. ASRC operates as a three-stage pipeline: asynchronous collection decouples simulated and physical rollouts from optimization so neither domain stalls on the other, availability-aware sampling adapts the real-data fraction within prescribed bounds and uses latest-first eviction to prioritize fresh rollouts, and decoupled PPO optimization accounts for policy lag across asynchronous updates for both direct policy learning and residual adaptation of a frozen $π_{0.5}$ model. Across three physical manipulation tasks, ASRC achieves high final success in every task and policy setting, substantially outperforming real-only, static, and off-policy baselines while executing tasks faster and more consistently and accelerating wall-clock policy improvement.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>当只有一台物理机器人可用时，通过在线交互改进已有的机器人策略具有挑战性。虽然仿真可以提供并行 rollout，但物理采集速度慢，且会被重置和操作员反馈间歇性打断，这使得需要真实世界基础和新策略内数据的 PPO 风格微调变得复杂。我们提出异步虚实协同训练（ASRC），这是一个在有限真实硬件下实现连续、策略内虚实学习的框架。ASRC 作为三阶段流程运行：异步采集将仿真和物理 rollout 与优化解耦，使任一领域都不会因另一领域而停滞；可用性感知采样在指定范围内自适应调整真实数据比例，并使用最新优先驱逐来优先处理新的 rollout；解耦 PPO 优化考虑异步更新中的策略滞后，用于直接策略学习和冻结 $\pi_{0.5}$ 模型的残差自适应。在三个物理操作任务中，ASRC 在每个任务和策略设置下都实现了高最终成功率，显著优于仅真实、静态和离策略基线，同时更快、更一致地执行任务，并加速了挂钟时间的策略改进。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

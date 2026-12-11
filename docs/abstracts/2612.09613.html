@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>AeroPilot: Unifying Aerial Vision-Language Navigation through Skill Composition</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Aerial Vision-Language Navigation (AVLN) requires unmanned aerial vehicles (UAVs) to understand natural-language instructions and interact with their environments to complete navigation tasks. Existing methods often rely on navigation models or execution workflows tailored to specific benchmarks, which can require additional training or redesign to support different AVLN tasks. To bridge this gap, we propose AeroPilot, a unified agent framework that supports diverse AVLN tasks through reusable skills and a shared execution mechanism. AeroPilot organizes knowledge, perception, physical operations, and progress control into a shared skill library. A multimodal large language model (MLLM) selects and combines tools according to the instruction and interaction context, while a common runtime executes tool calls and returns feedback. To support long-horizon navigation, AeroPilot links observations, measured motion, tool calls, and their results in chronological order, and constructs the decision context through history compression, recent-interaction retention, and visual evidence selection. Experiments on UAV-Flow, AerialVLN-S, and TravelUAV show that, using only front-facing observations, AeroPilot improves success rates by 12.09-13.19 and 3.41-5.72 percentage points on the first two benchmarks, respectively. On TravelUAV, AeroPilot achieves an overall success rate only 0.29 percentage points below the reported result of the trained baseline model. Ablation studies further demonstrate the contributions of interaction history organization and reusable skills. The code will be released at https://lz6years.github.io/AeroPilot-Docs/.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>空中视觉语言导航（AVLN）要求无人机（UAV）理解自然语言指令并与环境交互以完成导航任务。现有方法通常依赖针对特定基准定制的导航模型或执行工作流，这可能需要额外训练或重新设计以支持不同的AVLN任务。为弥补这一差距，我们提出AeroPilot，一个统一的智能体框架，通过可复用技能和共享执行机制支持多样化的AVLN任务。AeroPilot将知识、感知、物理操作和进度控制组织到一个共享技能库中。多模态大语言模型（MLLM）根据指令和交互上下文选择并组合工具，而通用运行时执行工具调用并返回反馈。为支持长时程导航，AeroPilot按时间顺序链接观察、测量运动、工具调用及其结果，并通过历史压缩、近期交互保留和视觉证据选择构建决策上下文。在UAV-Flow、AerialVLN-S和TravelUAV上的实验表明，仅使用前向观察，AeroPilot在前两个基准上分别将成功率提高了12.09-13.19和3.41-5.72个百分点。在TravelUAV上，AeroPilot的总体成功率仅比训练基线模型报告的结果低0.29个百分点。消融研究进一步证明了交互历史组织和可复用技能的贡献。代码将在https://lz6years.github.io/AeroPilot-Docs/发布。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

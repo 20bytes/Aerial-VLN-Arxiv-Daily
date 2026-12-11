@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Splat2View: Learning Viewpoint Utility Fields for 3D Gaussian Splatting</h1>
+      <h2>Abstract (EN)</h2>
+      <p>We propose Splat2View, which models viewpoint utility in a reconstructed 3D Gaussian Splatting (3DGS) scene as a continuous Viewpoint Utility Field (VUF). VUF combines view-dependent rendering reliability and object representativeness, extending 3DGS into a viewability-aware representation. Given an optimized 3DGS and a target specification, Splat2View infers the VUF in a feed-forward manner without requiring the training images or camera poses used for reconstruction. TraceNet predicts training-time observation traces from optimized Gaussian attributes to estimate rendering reliability, while IconNet distills the viewpoint preference of a vision--language model into a directional Gaussian representation to estimate object representativeness. Once constructed, the VUF can be queried efficiently across viewpoints without repeated RGB rendering or image-based model evaluation. Across our evaluation benchmarks, Splat2View achieves a better balance between rendering quality and object representativeness than geometric and image-based methods for optimal view selection, while maintaining competitive visual quality with substantially lower memory cost than image-based methods for camera trajectory generation. Human evaluation further shows strong agreement between VUF-selected viewpoints and user preferences. These results demonstrate that the VUF effectively models viewpoint utility by integrating rendering reliability and object representativeness, and can serve as a reusable viewpoint representation for diverse camera optimization problems.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>我们提出Splat2View，在重建的3D高斯泼溅（3DGS）场景中将视点效用建模为连续的视点效用场（VUF）。VUF结合了视角相关的渲染可靠性和对象代表性，将3DGS扩展为具有可视性感知的表示。给定优化后的3DGS和目标规范，Splat2View以前馈方式推断VUF，无需用于重建的训练图像或相机位姿。TraceNet从优化的高斯属性预测训练时的观察轨迹以估计渲染可靠性，而IconNet将视觉语言模型的视点偏好蒸馏为方向高斯表示以估计对象代表性。构建完成后，VUF可以在不同视点间高效查询，无需重复的RGB渲染或基于图像的模型评估。在我们的评估基准上，对于最优视角选择，Splat2View在渲染质量和对象代表性之间实现了比几何和基于图像的方法更好的平衡；对于相机轨迹生成，它以显著更低的内存成本保持了与基于图像的方法相当的视觉质量。人类评估进一步表明，VUF选择的视点与用户偏好高度一致。这些结果表明，VUF通过整合渲染可靠性和对象代表性有效地建模了视点效用，并可作为可重用的视点表示用于多样的相机优化问题。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

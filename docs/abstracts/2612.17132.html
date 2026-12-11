@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Real-Time VLAs with World Model Foresight</h1>
+      <h2>Abstract (EN)</h2>
+      <p>The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>视觉-语言-动作（VLA）策略的高推理延迟仍然是实时机器人控制的主要障碍。异步动作分块虽将VLA推理与机器人执行重叠，但每个新分块仍基于陈旧的视觉观测进行规划，导致观测-执行错位。我们提出WM4VLA，一种通过预测执行时观测来缓解此错位的实时VLA推理框架。WM4VLA遵循执行对齐调度，协调正在进行的机器人执行与顺序的世界模型预测和VLA推理。当机器人执行已提交动作时，世界模型首先预测执行时观测，然后VLA基于该预测规划下一分块。由于预测先于VLA推理，世界模型每毫秒的延迟都会延长所需的预测视野，从而紧密耦合预测精度与速度。WM4VLA通过两个关键设计解决这种耦合：一是视野条件世界模型，学习动作条件动力学并直接预测调度视野下的观测而不生成中间帧；二是端到端加速方案，在单个消费级NVIDIA RTX 4090 GPU上将延迟从4.18秒降至31.3毫秒。为评估WM4VLA，我们在Kinetix和Meta-World仿真中以及真实世界动态传送带拾取任务上进行了挑战性实验。我们的方法在无策略重训练和有策略重训练情况下均优于实时异步VLA基线，证明了世界模型前瞻用于高保真实时控制的可行性。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

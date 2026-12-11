@@ -20,11 +20,11 @@
 <body>
   <div class="wrap">
     <div class="card">
-      <h1>AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation&lt;br&gt;AeroRSI：面向空中视觉语言导航的递归自我改进&lt;br&gt;[摘要](abstracts/2611.24077.html)</h1>
+      <h1>AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation</h1>
       <h2>Abstract (EN)</h2>
-      <p>Abstract not available.</p>
+      <p>Vision-language-action (VLA) models enable unmanned aerial vehicles (UAVs) to follow natural-language instructions, yet still fail frequently in closed-loop flight. Correcting these failures requires repairs, i.e., actions that avoid them at the states the policy itself reaches, which human pilots cannot label at scale and rule-based planners cannot supply reliably. In this paper, we present AeroRSI, a recursive self-improvement framework in which an aerial navigation policy iteratively learns from its own failures. Our key insight is that a failing policy should judge its own repairs by flying on from them. Judged in this way, its sampled actions and even rule-based proposals that hurt it when imitated directly become reliable supervision. Moreover, an episode terminates at its first failure, concealing subsequent failures until the earlier ones are repaired. AeroRSI thus renews its supervision in every round, anchoring the failures of the current policy, verifying repairs by its continuation, and distilling them while keeping its behavior elsewhere. On TravelUAV, three rounds raise the success rate of a supervised 2B-parameter policy from 46.4% to 67.5% and reduce collisions by half, surpassing the previous state of the art by 10.6 points from the same initialization without extra human labels or inference cost. Code and models are available at https://github.com/starsholic/AeroRSI.</p>
       <h2>摘要 (ZH)</h2>
-      <p>未生成（可稍后重试翻译）</p>
+      <p>视觉-语言-动作（VLA）模型使无人机（UAV）能够遵循自然语言指令，但在闭环飞行中仍频繁失败。纠正这些失败需要修复，即在策略自身到达的状态下避免失败的动作，而人类飞行员无法大规模标注，基于规则的规划器也无法可靠提供。本文提出AeroRSI，一个递归自我改进框架，其中空中导航策略从自身失败中迭代学习。我们的关键洞察是：失败的策略应通过从修复动作继续飞行来评判修复。以此方式评判，其采样的动作，甚至直接模仿时会损害它的基于规则的提议，都成为可靠的监督。此外，一个回合在首次失败时终止，隐藏了后续失败，直到先前的失败被修复。因此，AeroRSI在每一轮更新其监督，锚定当前策略的失败，通过其延续验证修复，并在保持其他行为的同时蒸馏它们。在TravelUAV上，三轮将监督的20亿参数策略的成功率从46.4%提升至67.5%，并将碰撞减少一半，在相同初始化下无需额外人工标签或推理成本，超越先前最先进技术10.6个百分点。代码和模型可在https://github.com/starsholic/AeroRSI获取。</p>
       <p><a href="../index.html">← Back</a></p>
     </div>
   </div>

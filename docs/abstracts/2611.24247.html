@@ -20,11 +20,11 @@
 <body>
   <div class="wrap">
     <div class="card">
-      <h1>Allocentric Memory, Egocentric Acting: A Dual-Frame VLA for Urban Aerial Navigation&lt;br&gt;异中心记忆，自中心行动：面向城市空中导航的双框架VLA&lt;br&gt;[摘要](abstracts/2611.24247.html)</h1>
+      <h1>Allocentric Memory, Egocentric Acting: A Dual-Frame VLA for Urban Aerial Navigation</h1>
       <h2>Abstract (EN)</h2>
-      <p>Abstract not available.</p>
+      <p>Language-goal aerial navigation requires a UAV to reach a destination specified in natural language using observations collected during flight. A key challenge is linking changing egocentric perception with spatial evidence anchored to stable locations for long-range navigation. We propose CityNav-VLA, a dual-frame vision-language-action model for urban navigation integrating dynamic egocentric context with persistent allocentric spatial memory. The UAV incrementally accumulates visual observations on a fixed north-up map initialized with geographic and landmark priors, preserving evidence across viewpoint changes. A dynamic query conditioned on the instruction, current observations, UAV state, and motion history retrieves relevant memory evidence to predict a map-frame target. A deterministic controller converts this target into body-frame commands using the UAV&#x27;s current pose, connecting global reasoning with egocentric execution. To reduce target fluctuations over long horizons, early goal commitment (EGC) fixes the execution target to the coordinate-wise median of the first $K$ predictions without extra trainable parameters. On Test Unseen, CityNav-VLA reduces NE by 21.2% and improves SR and SPL by 15.8% and 30.9%, respectively. It also reduces NE by 6.2% and improves SR and SPL by 5.6% and 23.2%, respectively, relative to the former SOTA after dataset refinement. Cumulative ablations show that navigation-map features yield the largest gains, while metric coordinates further improve endpoint accuracy. With a 4B-scale backbone, inference averages 0.68 s per decision with 8.6 GB peak memory on a single A100, presenting remarkable model efficiency.</p>
       <h2>摘要 (ZH)</h2>
-      <p>未生成（可稍后重试翻译）</p>
+      <p>语言目标空中导航要求无人机利用飞行过程中收集的观测到达自然语言指定的目的地。一个关键挑战是将不断变化的自我中心感知与锚定在稳定位置的空间证据联系起来，以实现长距离导航。我们提出CityNav-VLA，一种用于城市导航的双框架视觉-语言-动作模型，将动态自我中心上下文与持久的异中心空间记忆相结合。无人机在初始化的地理和地标先验的固定北向上地图上增量累积视觉观测，在视点变化中保留证据。以指令、当前观测、无人机状态和运动历史为条件的动态查询检索相关记忆证据以预测地图框架目标。确定性控制器利用无人机当前位姿将此目标转换为机体框架命令，连接全局推理与自我中心执行。为减少长时程中的目标波动，早期目标承诺（EGC）将执行目标固定为前$K$次预测的坐标中位数，无需额外可训练参数。在Test Unseen上，CityNav-VLA将NE降低21.2%，并将SR和SPL分别提高15.8%和30.9%。在数据集精炼后，相对于前SOTA，它还将NE降低6.2%，并将SR和SPL分别提高5.6%和23.2%。累积消融实验表明，导航地图特征带来最大增益，而度量坐标进一步提高终点精度。在4B规模骨干网络上，单张A100上推理平均每次决策0.68秒，峰值内存8.6 GB，展现出卓越的模型效率。</p>
       <p><a href="../index.html">← Back</a></p>
     </div>
   </div>

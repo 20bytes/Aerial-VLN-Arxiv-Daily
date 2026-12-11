@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>DONK: Multiplayer World Models with Generative World State</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Multiplayer world models must synthesize consistent views of a shared environment while preserving the consequences of each player&#x27;s actions. Existing approaches either leave physical state implicit in visual features or separate its evolution from video generation through an external state model. We present DONK, a multiplayer world model that jointly generates multi-view video and explicit entity states. Shared-state diffusion represents each entity as a token in a shared state row and denoises these tokens together with the video in one network. This formulation couples physical dynamics with visual synthesis, grounds all views in a common world state, and enables state readout and editing throughout a rollout. Shared-state distillation combines flow-map learning with on-policy distribution matching to produce video and state in a single step, and aligns every view with the generated state. On four-player Rocket League, our method achieves state-of-the-art performance, and its one-step model runs in real time while surpassing every compared method in visual quality, control, and cross-view consistency and giving the best one-minute rollouts. Edits of the generated state carry over to all four views, and experiments on Counter-Strike 2 show that the same design transfers to a second multiplayer game.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>多人世界模型必须合成共享环境的一致视图，同时保留每个玩家动作的后果。现有方法要么将物理状态隐含在视觉特征中，要么通过外部状态模型将其演化与视频生成分离。我们提出DONK，一种联合生成多视图视频和显式实体状态的多人世界模型。共享状态扩散将每个实体表示为共享状态行中的一个令牌，并在一个网络中将这些令牌与视频一起去噪。这种形式将物理动力学与视觉合成耦合，将所有视图建立在共同的世界状态上，并支持在整个展开过程中进行状态读取和编辑。共享状态蒸馏将流图学习与同策略分布匹配相结合，以单步生成视频和状态，并使每个视图与生成的状态对齐。在四人火箭联盟中，我们的方法达到了最先进的性能，其单步模型实时运行，在视觉质量、控制和跨视图一致性方面超越了所有比较方法，并给出了最佳的一分钟展开。生成状态的编辑会传递到所有四个视图，并且在《反恐精英2》上的实验表明，相同的设计可以迁移到第二款多人游戏。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

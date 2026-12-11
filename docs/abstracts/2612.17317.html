@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Whole-body motion tracking serves as a core foundation for humanoid motor skills and control. Yet as humanoid hardware diversifies rapidly, existing trackers still require per-robot training, motivating a single policy that generalizes across morphologies and transfers zero-shot to unseen humanoids. Prior cross-embodiment methods train one conditioned policy on real or generated bodies to absorb all variation across robots. However, humanoids differ not only in the physical properties that govern motion, but also in arbitrary interface conventions such as action scaling, reference frames, and default poses. When left unaligned, these conventions become entangled with real dynamics, impeding zero-shot transfer to unseen humanoids. We present CanonMimic, which maps observations, actions, and body descriptions into a canonical interface where every quantity carries a consistent physical meaning across humanoids, isolating genuine physical differences. Built on this canonical interface, we combine procedural body generation across physical properties and joint layouts with a morphology-conditioned policy trained through a differentiable world model. On 16 unseen humanoids, CanonMimic reaches 94.4% zero-shot tracking success, compared with 69.9% for a morphology-conditioned baseline trained on the same bodies.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>全身运动跟踪是人形机器人运动技能与控制的核心基础。然而，随着人形机器人硬件的快速多样化，现有跟踪器仍需要针对每个机器人进行训练，这促使我们研究一种能够跨形态泛化并零样本迁移到未见人形机器人的单一策略。先前的跨具身方法在真实或生成的躯体上训练一个条件策略，以吸收机器人之间的所有差异。然而，人形机器人不仅在支配运动的物理属性上存在差异，还在动作缩放、参考系和默认姿态等任意接口约定上有所不同。若不对齐，这些约定会与真实动力学纠缠在一起，阻碍零样本迁移到未见的人形机器人。我们提出了CanonMimic，它将观测、动作和身体描述映射到一个规范接口中，其中每个量在人形机器人之间都具有一致的物理意义，从而隔离出真正的物理差异。基于这一规范接口，我们将跨物理属性和关节布局的程序化身体生成与通过可微世界模型训练的形态条件策略相结合。在16个未见的人形机器人上，CanonMimic达到了94.4%的零样本跟踪成功率，而在相同躯体上训练的形态条件基线为69.9%。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

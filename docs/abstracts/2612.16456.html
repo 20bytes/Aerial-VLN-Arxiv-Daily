@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Adaptive Fast-Slow UAV Navigation with Scene Complexity Awareness</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Recent Unmanned Aerial Vehicle (UAV) Vision-Language Navigation (VLN) methods increasingly rely on complex Vision-Language Model (VLM) reasoning pipelines to improve navigation reliability. However, not every navigation decision requires such extensive reasoning. Applying these pipelines uniformly across all decision steps introduces unnecessary latency and computational overhead. Balancing UAV flight speed and VLM reasoning quality therefore remains a critical yet underexplored challenge in UAV-VLN. To address this, we propose a fast-slow navigation framework that separates high-level waypoint decision-making from low-level flight execution. Specifically, at each navigation decision step, the slow system generates an intermediate waypoint and dynamically adjusts its VLM reasoning budget according to the difficulty of the current navigation state. The fast system then performs waypoint-to-waypoint motion planning, converting the selected waypoint into a safe and executable trajectory. To further coordinate the fast and slow systems, we introduce a scene complexity score that estimates the difficulty of the current navigation decision. Experimental results show that, compared with a conventional slow-system baseline that performs full reasoning at every navigation decision step, our method reduces the average VLM reasoning time by 49.4\% and the flight time by 65.2\%. Furthermore, compared with representative state-of-the-art methods, our approach achieves 2.57$\times$ the flight speed without compromising the navigation success rate.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>近年来，无人机（UAV）视觉语言导航（VLN）方法越来越依赖于复杂的视觉语言模型（VLM）推理流程来提高导航可靠性。然而，并非每个导航决策都需要如此广泛的推理。在所有决策步骤中统一应用这些流程会带来不必要的延迟和计算开销。因此，平衡无人机飞行速度和VLM推理质量仍然是无人机VLN中一个关键但尚未充分探索的挑战。为了解决这个问题，我们提出了一个快慢导航框架，将高层航点决策与低层飞行执行分开。具体来说，在每个导航决策步骤中，慢系统生成一个中间航点，并根据当前导航状态的难度动态调整其VLM推理预算。然后，快系统执行航点到航点的运动规划，将选定的航点转换为安全且可执行的轨迹。为了进一步协调快慢系统，我们引入了一个场景复杂度分数，用于估计当前导航决策的难度。实验结果表明，与在每个导航决策步骤都执行完整推理的传统慢系统基线相比，我们的方法将平均VLM推理时间减少了49.4%，飞行时间减少了65.2%。此外，与代表性的最先进方法相比，我们的方法在不妨碍导航成功率的情况下实现了2.57倍的飞行速度。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Understanding and Harnessing Latent Knowledge in Large Foundation Models</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to dark knowledge in distillation, and compare studies by content, internal carrier, method, and supporting evidence. Behavioral comparisons reveal when answers change, but attributing a change to knowledge access requires accounting for the evidence each condition provides. Probes can recover information absent from an answer, while targeted interventions on components and computational paths test whether the model uses it to reach a decision. When performance improves, we must also ask where the information comes from. A prompt may cue prior knowledge, a supervised readout may learn part of the task, and a donor model may supply an item-specific clue. We therefore assess reuse by asking how recipients perform on new inputs, whether they still need the donor at inference, and which original capabilities they retain. We also review how studies measure accessibility and stability, use internal signals to assess answer reliability and model capabilities, and weigh gains against computational costs. Open questions include how to validate perceptual and action knowledge that is hard to verbalize, distinguish elicitation from new learning, and trace changes across architectures and updates. For scientific discovery, world models, and agents, the question is whether inferred regularities withstand independent tests, guide prediction and action in new settings, and can be revised in light of counterexamples.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>大型基础模型（LFMs）习得的知识并非总能被可靠地表达或使用。例如，改写问题可能干扰事实回忆，而模型可以在不使用图像的情况下正确回答视觉问题。为研究这一差距，我们将潜在知识定义为在特定任务和访问条件下其表达或使用受到限制的习得信息和规律。我们追溯其形成与组织，将其与参数知识和隐式知识以及蒸馏中的暗知识相关联，并按内容、内部载体、方法和支持证据对研究进行比较。行为比较揭示了答案何时发生变化，但将变化归因于知识访问需要考虑每种条件所提供的证据。探针可以恢复答案中缺失的信息，而对组件和计算路径的定向干预则检验模型是否利用该信息做出决策。当性能提升时，我们还必须追问信息从何而来。提示可能激活先验知识，监督式读出可能学习了任务的一部分，而供体模型可能提供特定于项目的线索。因此，我们通过考察接收者在新输入上的表现、推理时是否仍需供体以及保留哪些原始能力来评估复用。我们还回顾研究如何测量可访问性和稳定性、利用内部信号评估答案可靠性和模型能力，并权衡收益与计算成本。开放性问题包括如何验证难以言表的感知和行动知识、区分引出与新学习，以及追踪跨架构和更新的变化。对于科学发现、世界模型和智能体而言，问题在于推断出的规律能否经受独立测试、在新环境中指导预测和行动，并能根据反例进行修正。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

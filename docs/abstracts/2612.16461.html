@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Monolithic vision-language-action (VLA) models keep a multi-billion-parameter decoder inside the control loop, where batch-one DRAM bandwidth bounds the decision rate: a 3B-parameter FP16 autoregressive decoder on a 68 GB/s edge module needs at least 353 ms for one four-token command. Vision-Predictor-Action (VPA) and Aero-VPA remove language decoding from the loop and run a sub-20M-parameter latent predictor with a two-step flow-matching solver, but their preprints show that such a loop is neither a semantic planner nor safe without a deterministic shield. We therefore treat VPA as a subcortical-cerebellar co-processor and specify the rest of the brain around it. We contribute (i) Brain-VPA, a unified eight-part cortico-cerebellar architecture with an end-to-end multi-rate dataflow, explicit tensor interfaces, a three-bus asynchronous contract, and a bandwidth-schedulability condition for the whole pipeline; (ii) a sharp-wave-ripple-inspired offline consolidation loop that distills cortex-solved recoveries into skill-gated cerebellar primitives with exact non-interference and into verified finite-state rules for the basal ganglia; (iii) a hypothalamic allostasis governor that enters energy, thermal and compute budgets into the runtime objective as barrier constraints and gives a compute-aware safe-speed bound; and (iv) remedies for VPA&#x27;s open issues (multi-milestone phase resets, the mini-batch VICReg rank floor, copycat causal confusion, sim-to-real transfer) and for two integration bottlenecks (cross-frequency jitter, shield-versus-replanning arbitration). The paper reports no new robot or training experiments and closes with a pre-registered evaluation protocol.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>单体视觉-语言-动作（VLA）模型将数十亿参数的解码器保留在控制回路中，其中批量为一的DRAM带宽限制了决策速率：在68 GB/s的边缘模块上，一个30亿参数的FP16自回归解码器处理一个四令牌命令至少需要353毫秒。视觉-预测器-动作（VPA）和Aero-VPA将语言解码移出回路，并运行一个参数量低于2000万的潜在预测器，采用两步流匹配求解器，但它们的预印本表明，这样的回路既不是语义规划器，也没有确定性防护盾时也不安全。因此，我们将VPA视为皮质下-小脑协处理器，并围绕它指定大脑的其余部分。我们的贡献包括：（i）Brain-VPA，一个统一的八部分皮质-小脑架构，具有端到端多速率数据流、显式张量接口、三总线异步契约以及整个流水线的带宽可调度性条件；（ii）一个受尖波涟漪启发的离线巩固回路，将皮层解决的恢复蒸馏为具有精确非干扰的技能门控小脑基元，并蒸馏为基底神经节的经过验证的有限状态规则；（iii）一个下丘脑稳态调节器，将能量、热和计算预算作为障碍约束进入运行时目标，并给出计算感知的安全速度边界；以及（iv）针对VPA未决问题的补救措施（多里程碑相位重置、小批量VICReg秩下限、模仿因果混淆、仿真到现实迁移）以及两个集成瓶颈（跨频率抖动、防护盾与重新规划的仲裁）。本文不报告新的机器人或训练实验，并以预注册的评估协议结束。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

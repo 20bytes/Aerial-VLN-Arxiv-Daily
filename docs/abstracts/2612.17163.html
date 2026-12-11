@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Robotic reward models replace task-specific hand-crafted rewards by estimating manipulation progress from observations, providing dense feedback for reinforcement learning, trajectory ranking, demonstration filtering, and failure detection. However, existing vision-language reward models typically train on coarse temporal or terminal labels that leave intermediate physical interactions unsupervised, causing RGB-only estimators to conflate elapsed arm motion with genuine goal progress and miss low-motion contact milestones. We present TouchMeter, an event-aware reward model that grounds instruction-conditioned task progress in physical interaction events. We curate 3.84M manipulation records with structured video descriptions, 1.50M event-indexed records, and 5.3M multimodal pretraining windows, extracting interaction keyframes from optical tactile changes when available and normalized gripper transitions otherwise. Through modality-subset pretraining over visual, tactile, and gripper-state streams, our Tactile Bridge Encoder (TBE) captures fine contact physics with touch while preserving an interaction-grounded visual branch for RGB-only inference. Built on a 4B multimodal backbone, TouchMeter fuses frozen TBE tokens with visual history to jointly predict task progress, interaction keyframes, and next-event countdowns. Frozen TBE leads all five tactile perception metrics and UniVTAC policy transfer; under RGB-only inference, TouchMeter attains 0.95 OOD VOC-last and 0.74 OOD Kendall&#x27;s $τ_a$ on RBM-EVAL and 90.77% Top-1 accuracy on language-video matching, while optical tactile cues yield 3.0-3.8x stronger low-motion grasp gains and consistent offline and online policy improvements on LIBERO and UniVTAC. We will release our models, code, and datasets to support future contact-aware robotic reward modeling.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>机器人奖励模型通过从观测中估计操作进度来替代任务特定的手工设计奖励，为强化学习、轨迹排序、演示过滤和故障检测提供密集反馈。然而，现有的视觉-语言奖励模型通常在粗糙的时间或终端标签上训练，使得中间物理交互过程缺乏监督，导致仅依赖RGB的估计器将机械臂运动时间与真正的目标进度混为一谈，并错过低运动量的接触里程碑。我们提出TouchMeter，一种事件感知的奖励模型，将指令条件下的任务进度建立在物理交互事件之上。我们构建了包含结构化视频描述的384万条操作记录、150万条事件索引记录和530万多模态预训练窗口，在可用时从光学触觉变化中提取交互关键帧，否则使用归一化的夹爪状态转换。通过对视觉、触觉和夹爪状态流进行模态子集预训练，我们的触觉桥接编码器（TBE）在保留交互接地的视觉分支以支持纯RGB推理的同时，利用触觉捕捉精细接触物理。基于40亿参数的多模态主干，TouchMeter融合冻结的TBE令牌与视觉历史，联合预测任务进度、交互关键帧和下一事件倒计时。冻结的TBE在全部五项触觉感知指标和UniVTAC策略迁移上领先；在纯RGB推理下，TouchMeter在RBM-EVAL上达到0.95的OOD VOC-last和0.74的OOD Kendall&#x27;s τ_a，在语言-视频匹配上达到90.77%的Top-1准确率，而光学触觉线索在低运动抓取上带来3.0-3.8倍的更强增益，并在LIBERO和UniVTAC上实现一致的离线和在线策略改进。我们将发布模型、代码和数据集，以支持未来接触感知的机器人奖励建模。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

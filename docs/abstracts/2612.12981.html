@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Aerial vision-language navigation opens new opportunities for greater UAV autonomy. However, existing methods focus largely on short-horizon instructions in open spaces and perform poorly on long-horizon instructions, especially in confined and cluttered environments. We propose AeroWAM, a world action model for aerial navigation that incorporates progress awareness to achieve long-horizon instruction following. First, we develop a compact temporal visual memory and compress historical observations into visual tokens with temporal encodings. Together with the current instruction, these tokens condition a diffusion transformer through cross-attention to generate history-aware actions. Second, we jointly predict a termination signal alongside the flight action and future states, so that termination decisions account for both past progress and anticipated motion outcomes. This progress-aware design substantially improves sub-instruction completion prediction, enabling more reliable long-horizon instruction following. On the IndoorUAV benchmark for 3D UAV navigation, AeroWAM substantially outperforms existing approaches, improving the long-horizon success rate in unseen environments by 26.27 percentage points. To reduce inference cost, we further develop activation-guided pruning and latent-guided distillation, reaching an inference rate of 1.3 Hz on a Jetson Orin NX. Finally, we show that with fully onboard inference, AeroWAM achieves continuous, smooth real-world flight in confined environments while following long-horizon language instructions.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>空中视觉语言导航为提升无人机自主性开辟了新机遇。然而，现有方法主要关注开放空间中的短时程指令，在长时程指令上表现不佳，尤其是在受限和杂乱环境中。我们提出AeroWAM，一种面向空中导航的世界动作模型，它融入进度感知以实现长时程指令跟随。首先，我们开发了一种紧凑的时间视觉记忆，并将历史观测压缩为带有时间编码的视觉标记。这些标记与当前指令一起，通过交叉注意力对扩散变换器进行条件化，以生成历史感知的动作。其次，我们联合预测终止信号、飞行动作和未来状态，使终止决策同时考虑过去的进度和预期的运动结果。这种进度感知设计显著提升了子指令完成预测能力，从而实现了更可靠的长时程指令跟随。在用于3D无人机导航的IndoorUAV基准上，AeroWAM大幅优于现有方法，在未见环境中将长时程成功率提高了26.27个百分点。为降低推理成本，我们进一步开发了激活引导剪枝和潜在引导蒸馏，在Jetson Orin NX上达到1.3 Hz的推理速率。最后，我们展示了在完全机载推理下，AeroWAM能够在受限环境中实现连续、平滑的真实世界飞行，同时跟随长时程语言指令。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

@@ -20,11 +20,11 @@
 <body>
   <div class="wrap">
     <div class="card">
-      <h1>FaB-Fly: Foresight and Backtracking for Aerial Vision-and-Language Navigation&lt;br&gt;FaB-Fly：面向空中视觉与语言导航的前瞻与回溯&lt;br&gt;[摘要](abstracts/2612.01211.html)</h1>
+      <h1>FaB-Fly: Foresight and Backtracking for Aerial Vision-and-Language Navigation</h1>
       <h2>Abstract (EN)</h2>
-      <p>Abstract not available.</p>
+      <p>In aerial vision-and-language navigation, an unmanned aerial vehicle (UAV) follows natural-language instructions specifying landmarks and movement relative to them. Recent memory-based hierarchical approaches retrieve candidate landmark locations from memory and use a planner to select successive targets. However, several locations may match the same landmark description, so the planner must assess whether flying to each candidate would satisfy the instruction. If the UAV moves on after arrival without checking whether its flight followed the instruction, an incorrect choice can lead to further navigation errors. We propose FaB-Fly, a zero-shot hierarchical navigation framework that uses Foresight to select targets and Backtracking to recover from incorrect target choices. Foresight uses a video world model to generate a flight video for each candidate, based on the current observation and a candidate-specific movement instruction. A multimodal large language model compares the predicted videos against the corresponding part of the navigation instruction to select the target. After execution, Backtracking evaluates the observed flight against the same part of the instruction. If the observed flight does not match that part, the UAV returns to the previous decision point and retries with another candidate. Experiments on AerialVLN-S and AerialVLN-Fine show that FaB-Fly outperforms baseline methods in success rate. Further analyses confirm the effectiveness of both Foresight and Backtracking, and show a favorable trade-off between performance and computation time.</p>
       <h2>摘要 (ZH)</h2>
-      <p>未生成（可稍后重试翻译）</p>
+      <p>在空中视觉与语言导航中，无人机（UAV）遵循指定地标及其相对运动的自然语言指令。近期基于记忆的分层方法从记忆中检索候选地标位置，并使用规划器选择后续目标。然而，多个位置可能匹配同一個地标描述，因此规划器必须评估飞往每个候选位置是否能满足指令。如果无人机到达后继续移动而不检查其飞行是否遵循指令，错误的选择可能导致进一步的导航错误。我们提出FaB-Fly，一种零样本分层导航框架，使用前瞻选择目标，并使用回溯从错误的目标选择中恢复。前瞻使用视频世界模型，基于当前观察和特定于候选的运动指令，为每个候选生成飞行视频。多模态大语言模型将预测视频与导航指令的相应部分进行比较以选择目标。执行后，回溯根据指令的同一部分评估观察到的飞行。如果观察到的飞行与该部分不匹配，无人机返回上一决策点并尝试另一个候选。在AerialVLN-S和AerialVLN-Fine上的实验表明，FaB-Fly在成功率上优于基线方法。进一步分析证实了前瞻和回溯的有效性，并展示了性能与计算时间之间的有利权衡。</p>
       <p><a href="../index.html">← Back</a></p>
     </div>
   </div>
