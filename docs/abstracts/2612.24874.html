@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Joint-Embedding Predictive Architectures (JEPAs) learn latent world models, yet dense predictors and isotropic regularizers absorb arbitrary rotations, leaving physical factors entangled. Recovering one factor per coordinate therefore requires both the right subspace and basis. To fix the basis without adding parameters or raising linear predictive risk, we introduce a closed-form anisotropic predictor (AP-JEPA). Its loss provably splits into a rotation-invariant dense-predictor term that selects the subspace and a cross-talk term that aligns coordinates with factors of distinct timescales. However, nonlinear encoders can still fill this subspace with spurious features, such as squares of slow factors. We characterize when whitening and SIGReg prevent this and propose PairSIGReg to jointly regularize consecutive embeddings, recovering the factor subspace for any distinct timescale spectrum. Across six dynamical and image benchmarks, AP-JEPA with PairSIGReg raises average mean correlation coefficient (MCC) from $.636$ to $.778$ while achieving the highest linear readout ($R^2=.902$). Because cross-talk decouples from the subspace, minimizing it in closed form on frozen I-JEPA and V-JEPA preserves linear readout and lifts single-coordinate $R^2$ from~$.10$ to~$.81$. Finally, adding these terms to the LeWM world model improves both its native MCC and its goal-image planning success.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>联合嵌入预测架构（JEPA）学习潜在世界模型，但稠密预测器和各向同性正则化器会吸收任意旋转，导致物理因素纠缠在一起。因此，每个坐标恢复一个因素既需要正确的子空间，也需要正确的基。为了在不增加参数或不提高线性预测风险的情况下固定基，我们引入了一种闭式各向异性预测器（AP-JEPA）。其损失可证明分解为一个选择子空间的旋转不变稠密预测器项，以及一个使坐标与不同时间尺度的因素对齐的串扰项。然而，非线性编码器仍可能用虚假特征（例如慢因素的平方）填充该子空间。我们刻画了白化和SIGReg何时能防止这种情况，并提出PairSIGReg来联合正则化连续嵌入，从而对任何不同时间尺度谱恢复因素子空间。在六个动力学和图像基准上，带有PairSIGReg的AP-JEPA将平均平均相关系数（MCC）从$.636$提高到$.778$，同时实现了最高的线性读出（$R^2=.902$）。由于串扰与子空间解耦，在冻结的I-JEPA和V-JEPA上以闭式最小化串扰可保持线性读出，并将单坐标$R^2$从约$.10$提升到约$.81$。最后，将这些项添加到LeWM世界模型中，既提高了其原生MCC，也提高了其目标图像规划成功率。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

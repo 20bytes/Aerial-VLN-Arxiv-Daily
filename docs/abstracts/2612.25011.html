@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>BADAS-3-Edge: A Driving World Model That Runs on the Dashcam</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Driving world models learn rich representations of how scenes evolve, and models built on them can anticipate collisions, predict future trajectories and estimate ego-motion from a single dashcam. Their size, input resolution and per-frame window recomputation, however, put them far beyond the inexpensive processors inside production dashcams. We present BADAS-3-Edge, a 29M-parameter causal video transformer that carries all four outputs of the 1.04B-parameter BADAS-3.0 model (collision risk, six candidate trajectories with a selector, ego pose and speed) onto a dashcam with a 1 GB NPU. The student is initialised from an in-domain driving world model and distilled from the teacher. A key-value cache and two phase-shifted, weight-shared streams replace the window recomputation and give one output per frame at 8 Hz; over an hour of sustained operation on the camera no step exceeded the frame period. The student ranks collision risk within a few hundredths of AP of models ten to thirty-six times larger, and selecting one of its candidate plans, rather than averaging them, doubles the number of reconstructed real crashes it passes. Controlled studies show that the in-domain world-model prior matters as much as depth for a model this small, and that training through the cache recovers most of the trajectory accuracy that a window-trained model loses when it streams. The student is offered as a hosted model.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>驾驶世界模型能够学习场景如何演变的丰富表征，基于此类模型构建的系统可以从单个行车记录仪中预判碰撞、预测未来轨迹并估计自车运动。然而，它们的模型规模、输入分辨率以及逐帧窗口重计算，使其远远超出了量产行车记录仪内部廉价处理器的能力。我们提出 BADAS-3-Edge，这是一个拥有 2900 万参数的因果视频 Transformer，将 10.4 亿参数的 BADAS-3.0 模型的全部四项输出（碰撞风险、带选择器的六条候选轨迹、自车位姿与速度）移植到配备 1 GB NPU 的行车记录仪上。该学生模型由域内驾驶世界模型初始化，并从教师模型蒸馏得到。键值缓存与两条相位偏移、权重共享的流取代了窗口重计算，以 8 Hz 的频率实现每帧一次输出；在摄像头上持续运行超过一小时，没有任何一步超出帧周期。该学生模型的碰撞风险排序与规模为其十到三十六倍的模型相比，AP 差距仅几个百分点；并且从其候选规划中选择一条而非对其取平均，使其通过的真实碰撞重建数量翻倍。对照研究表明，对于如此小的模型，域内世界模型先验的重要性不亚于深度，而通过缓存进行训练可以挽回窗口训练模型在流式运行时损失的大部分轨迹精度。该学生模型以托管模型的形式提供。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

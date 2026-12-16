@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Autonomous electric vehicles (AVs) offer zero dispatch delay for rapid critical load restoration during distribution outages. However, the dispatcher must operate under telemetry packet loss and delay while contending with reduced vehicle mobility from traffic signals darkened by outages and operational design domain (ODD) limits. We formulate AV dispatch on a coupled power, road, and fleet system as a partially observable Markov decision process (POMDP) and propose a world model planner grounded in network physics. A recurrent state-space model (RSSM) trained on logged episodes samples belief particles of the hidden system states from lossy telemetry. Candidate plans are scored across particles using a single step of network physics plus the continuation value from complete-information mixed-integer linear programming (MILP), while a trust region retains an expected-state MILP anchor unless most particles favor switching. On a coupled IEEE 33-bus and Sioux Falls testbed, the planner reduces weighted energy not served (wENS) by 52.9 kWh, or 14.7\%, compared with rolling MILP on stale telemetry, outperforms learned filtering and recurrent multi-agent reinforcement learning (MARL), closes 56\% of the gap to a complete-information oracle, and transfers to an IEEE 69-bus system without retuning. Further diagnostics confirm that physical plan scoring restores true decision rankings where purely neural value estimates rank nearly at random.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>自主电动汽车（AV）可在配电网停电期间实现零调度延迟的快速关键负荷恢复。然而，调度员必须在遥测丢包和延迟的条件下运行，同时还要应对因停电导致交通信号灯熄灭而降低的车辆机动性以及运行设计域（ODD）限制。我们将耦合的电力、道路和车队系统中的AV调度建模为部分可观测马尔可夫决策过程（POMDP），并提出一种基于网络物理的世界模型规划器。基于记录回合训练的循环状态空间模型（RSSM）从有损遥测中采样隐藏系统状态的信念粒子。候选方案通过一步网络物理计算加上来自完全信息混合整数线性规划（MILP）的延续价值，在粒子间进行评分，同时信赖域保留期望状态MILP锚点，除非大多数粒子倾向于切换。在耦合的IEEE 33节点和Sioux Falls测试台上，与基于陈旧遥测的滚动MILP相比，该规划器将加权未供电能量（wENS）降低了52.9 kWh，即14.7%，优于学习滤波和循环多智能体强化学习（MARL），弥补了与完全信息预言机之间56%的差距，并可无需重新调参迁移至IEEE 69节点系统。进一步的诊断证实，物理方案评分能够在纯神经价值估计几乎随机排序的情况下恢复真实的决策排序。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

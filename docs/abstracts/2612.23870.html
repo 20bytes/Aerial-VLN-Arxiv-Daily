@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>LargeGS: Efficient Gaussian Splatting Training for Large-Scale UAV Scene Reconstruction</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Aerial surveys acquired by unmanned aerial vehicles (UAVs) can contain thousands of overlapping photographs. Reconstructing a large scene from these images with 3D Gaussian splatting enables interactive inspection from new viewpoints, but training can exceed the memory of a single graphics processing unit (GPU). Keeping appearance parameters and optimizer states in host memory alleviates this constraint at the cost of frequent data transfers and repeated copying. We propose LargeGS, a view-adaptive training pipeline that uses the Gaussians selected for each camera to organize appearance transfers and size temporary rendering buffers. Within this pipeline, a factored spherical harmonic gradient representation allows the host optimizer to update 48 color coefficients per Gaussian from six values per view. During density control, a lineage-based refinement algorithm tracks how Gaussians inherit appearance and rebuilds the higher-order appearance tables only once per refinement event. We evaluated LargeGS on two real UAV surveys from Mill19 and four synthetic configurations from MatrixCity. LargeGS trained 1.53 to 2.11 times as fast as a baseline using the same host offloading policy. Both systems produced similar image quality on held-out views. On Mill19 Building, training time fell from 59.7 to 28.3 minutes while mean peak GPU memory remained below 4.3 GiB. The number of Gaussians selected for individual cameras varied ninefold within this survey, even at a fixed resolution. This variation helps explain why the total population alone cannot predict the communication required for a view. On the larger synthetic aerial scene, LargeGS trained a model with 29.9 million Gaussians on a workstation where GPU-only training ran out of memory, at the cost of higher host memory use than the offloaded baseline.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>由无人机（UAV）采集的航空勘测数据可能包含数千张重叠照片。利用3D高斯泼溅从这些图像重建大场景，能够实现从新视角进行交互式检查，但训练过程可能超出单个图形处理器（GPU）的显存容量。将外观参数和优化器状态保存在主机内存中可以缓解这一限制，但代价是频繁的数据传输和重复复制。我们提出了LargeGS，一种视角自适应训练流水线，它利用为每个相机选择的高斯来组织外观传输并确定临时渲染缓冲区的大小。在该流水线中，因子化球谐梯度表示允许主机优化器从每个视角的六个值更新每个高斯的48个颜色系数。在密度控制过程中，基于谱系的细化算法跟踪高斯如何继承外观，并且每次细化事件仅重建一次高阶外观表。我们在来自Mill19的两个真实无人机勘测数据集和来自MatrixCity的四种合成配置上评估了LargeGS。LargeGS的训练速度是采用相同主机卸载策略的基线的1.53至2.11倍。两个系统在留出视角上产生了相似的图像质量。在Mill19 Building上，训练时间从59.7分钟降至28.3分钟，同时平均峰值GPU显存保持在4.3 GiB以下。即使分辨率固定，该勘测中为单个相机选择的高斯数量也存在九倍的变化。这种变化有助于解释为什么仅凭高斯总数无法预测一个视角所需的通信量。在更大的合成航空场景上，LargeGS在一台仅使用GPU训练会内存不足的工作站上训练了一个包含2990万个高斯的模型，代价是主机内存使用量高于卸载基线。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

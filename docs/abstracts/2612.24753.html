@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle</h1>
+      <h2>Abstract (EN)</h2>
+      <p>In closed-loop driving, end-to-end systems shape not only their future observations but also the behavior of surrounding traffic. Yet existing benchmarks focus primarily on ego-centric measures of task completion, safety, and comfort, leaving their effects on traffic efficiency, kinematic fluctuations, and disturbance evolution insufficiently characterized. We present Scene2Flow, a traffic-aware closed-loop evaluation framework that connects visual policy execution with multiscale traffic-impact analysis. Built on a high-fidelity 3D Gaussian Splatting simulator, it combines operationally validated reactive background traffic, unified execution of heterogeneous end-to-end systems, and a matched, phase-aware analysis protocol. This protocol aligns background-vehicle identities and observation windows to quantify local following responses, fleet dynamics, exposure-normalized speed oscillations, and post-collision traffic burden. We evaluate five end-to-end systems across ten scenes spanning five road classes, three traffic-pressure levels, and two longitudinal response models, with additional controlled experiments involving background lane changes. In the main longitudinal-reactor experiments, the tested policies exhibit higher joint ego-change/follower-response rates, larger background acceleration and jerk fluctuations, and higher exposure-normalized speed-oscillation candidate rates than matched rule-based references. Post-collision analysis further reveals excess low-speed and stop time accumulated by surrounding vehicles. Scene2Flow extends closed-loop evaluation beyond ego-centric outcomes, enabling systematic diagnosis of the traffic effects induced by end-to-end autonomous driving systems.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>在闭环驾驶中，端到端系统不仅塑造其未来的观测，还影响周围交通的行为。然而，现有基准主要关注以自车为中心的任务完成、安全性和舒适性度量，对其在交通效率、运动学波动和扰动演化方面的影响刻画不足。我们提出Scene2Flow，一个交通感知的闭环评估框架，将视觉策略执行与多尺度交通影响分析相连接。该框架构建于高保真3D高斯泼溅模拟器之上，结合了经过操作验证的反应式背景交通、异构端到端系统的统一执行，以及匹配的、相位感知的分析协议。该协议对齐背景车辆身份和观测窗口，以量化局部跟随响应、车队动力学、暴露归一化的速度振荡以及碰撞后的交通负担。我们在跨越五种道路类别、三种交通压力水平和两种纵向响应模型的十个场景中评估了五个端到端系统，并进行了涉及背景车辆变道的额外控制实验。在主要的纵向反应器实验中，与匹配的基于规则的参考相比，所测试的策略表现出更高的联合自车变化/跟随者响应率、更大的背景加速度和加加速度波动，以及更高的暴露归一化速度振荡候选率。碰撞后分析进一步揭示了周围车辆累积的额外低速和停止时间。Scene2Flow将闭环评估扩展至以自车为中心的结果之外，能够系统性地诊断端到端自动驾驶系统所引发的交通影响。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

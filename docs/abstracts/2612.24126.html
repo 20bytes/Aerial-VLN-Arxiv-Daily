@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>NavHumans: Safety-Critical Pedestrian Scenarios for Post-Training and Closed-Loop Evaluation</h1>
+      <h2>Abstract (EN)</h2>
+      <p>End-to-end driving planners are trained and evaluated on real-world logs recorded under safe, everyday driving, which rarely contain safety-critical scenarios such as a pedestrian stepping out from behind a parked vehicle or crossing outside a marked crosswalk. In NAVSIM v1, only 3.5% of training sequences contain a pedestrian crossing event, and a much smaller percentage happen outside of designated locations such as crosswalks---too few to provide a reliable training signal for high-risk contexts. We introduce NavHumans, a benchmark and data generator for pedestrian-ego conflicts in photorealistic closed-loop simulation. The benchmark contains 277 scenes, scored with a closed-loop protocol on general driving (PDMS) and pedestrian collision avoidance. The data generator procedurally inserts pedestrians into 3D Gaussian Splatting reconstructions of real driving scenes in a way that ensures a collision along the recorded trajectory while leaving sufficient response time to prevent it. This approach produces safety-critical training scenarios at scale for both RL and supervised fine-tuning. Training on generated scenes reduces pedestrian-collision rates from 28.9% to 7.2% for VADv2 and from 47.3% to 20.1% for DriveVLA-W0, while improving driving scores and maintaining performance on the original scenes without inserted pedestrians.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>端到端驾驶规划器在安全日常驾驶条件下记录的真实世界日志上进行训练和评估，这些日志很少包含安全关键场景，例如行人从停放车辆后方突然走出或在标记人行横道外横穿马路。在NAVSIM v1中，只有3.5%的训练序列包含行人穿越事件，而在人行横道等指定位置之外发生的事件比例则更小——数量太少，无法为高风险场景提供可靠的训练信号。我们推出了NavHumans，这是一个用于逼真闭环仿真中行人-自车冲突的基准测试和数据生成器。该基准包含277个场景，采用闭环协议对通用驾驶（PDMS）和行人碰撞避免进行评分。该数据生成器以程序化方式将行人插入到真实驾驶场景的3D高斯溅射重建中，确保沿记录轨迹会发生碰撞，同时留出足够的反应时间来避免碰撞。这种方法为强化学习和监督微调大规模生成了安全关键训练场景。在生成的场景上训练可将VADv2的行人碰撞率从28.9%降低至7.2%，将DriveVLA-W0的行人碰撞率从47.3%降低至20.1%，同时提高驾驶评分，并在未插入行人的原始场景上保持性能。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

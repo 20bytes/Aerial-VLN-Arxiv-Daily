@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline. Existing multi-model pipelines chain independent detectors, SLAM, depth estimators, and VLMs that compound occlusion dropouts, scale drift, and cross-modal desynchronization. We present Anneal, a unified egocentric video annotator built by parameter-efficient adaptation of a single frozen Cosmos 3 Mixture-of-Transformers (MoT) world model to predict action language, bimanual 3D hand pose, and metric head-camera trajectory at once across monocular and synchronized stereo RGB streams. Processing a video clip at a time in one pass amortizes the 15.2B backbone into 6.7 s per 16-second clip on one GPU via deterministic single-forward action readout, while bidirectional temporal context and pretrained world priors provide implicit infilling against occlusion without any hand detector. The generation tower regresses continuous 3D hand skeletons and metric camera motion with camera-intrinsics conditioning; the understanding tower emits untimed macro activities interleaved with dual-slot per-hand timelines. Across ARCTIC, HOT3D, and EgoStandard, Anneal achieves 1.000 / 0.992 / 1.000 hand frame accuracy, 15.33 / 15.22 / 9.19 mm penalized 3D pose error (MP-p), and native metric camera trajectories (0.941 / 0.987 arc-length ratio; 14.4 and 13.3 mm translation RPE with lightweight KLT bundle adjustment). We introduce AnnealBench (49 egocentric manipulation clips), where Anneal scores 69.33 overall (+7.47 over unadapted Cosmos 3, comparable to GPT-6.3 Astra at 72.39, with top 0.820 transition precision). Scaling training data to 20,000 hours cuts wrist error by 61% (57.9 to 22.5 mm) and finger error by 48% (12.7 to 6.6 mm) log-linearly without saturation.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>将灵巧机器人操作从人类自我中心视频扩展，需要将原始RGB记录转换为帧对齐的监督信号：双手和头部相机的度量3D姿态，以及同一时间线上每只手的动作语言。现有多模型流水线串联独立的检测器、SLAM、深度估计器和VLM，会累积遮挡丢失、尺度漂移和跨模态不同步问题。我们提出Anneal，一个统一的自我中心视频标注器，通过对单个冻结的Cosmos 3混合Transformer（MoT）世界模型进行参数高效适配构建，可在单目和同步立体RGB流上同时预测动作语言、双手3D手部姿态和度量头部相机轨迹。每次处理一个视频片段，在单块GPU上每16秒片段耗时6.7秒，将15.2B骨干网络摊销，并通过确定性单次前向动作读出实现；双向时间上下文和预训练世界先验提供针对遮挡的隐式补全，无需任何手部检测器。生成塔以相机内参为条件回归连续3D手部骨架和度量相机运动；理解塔输出无时间标记的宏观活动，并与双槽位每手时间线交错。在ARCTIC、HOT3D和EgoStandard上，Anneal分别达到1.000 / 0.992 / 1.000的手部帧准确率、15.33 / 15.22 / 9.19 mm的惩罚3D姿态误差（MP-p），以及原生度量相机轨迹（弧长比0.941 / 0.987；配合轻量KLT光束法平差的平移RPE为14.4和13.3 mm）。我们引入AnnealBench（49个自我中心操作片段），Anneal总体得分为69.33（比未适配的Cosmos 3高7.47，与GPT-6.3 Astra的72.39相当，转场精确率最高达0.820）。将训练数据扩展至20,000小时，手腕误差降低61%（57.9至22.5 mm），手指误差降低48%（12.7至6.6 mm），呈对数线性且未饱和。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

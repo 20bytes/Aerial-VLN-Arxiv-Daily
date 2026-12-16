@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Humans know to act consistently across real and simulated environments because they can abstract away visual appearance to what matters for the task. Can robots achieve similar visual invariance? We present INVAR, a visual representation for zero-shot sim-to-real transfer. While classic sim-to-real methods rely on task-specific domain randomization (DR) to train visual encoders and action policies, INVAR distills diverse simulation randomizations into an invariant visual encoder that is self-supervised and scalable. It leverages self-distillation over an unlabeled corpus of simulated play data and robot rollouts without requiring real-world images during representation learning. A policy trained purely on nominal simulation data with a frozen INVAR encoder transfers zero-shot to the real world. INVAR nearly doubles the success rate of identical policies built on state-of-the-art pretrained encoders trained with standard DR, across both dexterous manipulation (0.61 vs. 0.30 mean success) and parallel-gripper manipulation (0.65 vs. 0.32). These results demonstrate that decoupling visual invariance into a task-agnostic encoder unlocks scalable, zero-shot sim-to-real transfer, similar to humans. Our website is available at https://xinyunsunshine.github.io/INVAR/.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>人类知道在真实和仿真环境中保持一致行动，因为他们能够将视觉外观抽象为对任务重要的内容。机器人能否实现类似的视觉不变性？我们提出了INVAR，一种用于零样本仿真到现实迁移的视觉表征。虽然经典的仿真到现实方法依赖任务特定的域随机化（DR）来训练视觉编码器和动作策略，但INVAR将多样的仿真随机化蒸馏到一个自监督且可扩展的不变视觉编码器中。它利用对未标注的仿真操作数据和机器人 rollout 语料库的自蒸馏，在表征学习期间不需要真实世界图像。仅使用标称仿真数据训练的策略搭配冻结的INVAR编码器，即可零样本迁移到真实世界。在灵巧操作（平均成功率0.61对0.30）和平行夹爪操作（0.65对0.32）中，INVAR使基于最先进预训练编码器（使用标准DR训练）的相同策略的成功率几乎翻倍。这些结果表明，将视觉不变性解耦为任务无关的编码器能够实现可扩展的零样本仿真到现实迁移，类似于人类。我们的网站见 https://xinyunsunshine.github.io/INVAR/。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

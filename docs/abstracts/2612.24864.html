@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Vision-language-action models (VLAs) have become remarkably capable at visually guided manipulation, yet they still struggle with contact-rich tasks such as insertion and pressing, which depend on how hard the robot presses as well as where it moves. The usual remedy is to add force/torque sensors or tactile skins and feed their readings to the policy, adding cost and hardware. We argue that the force is already in the demonstrations. On a compliant arm, pressing means commanding a position the arm cannot reach, so the demonstrations record a small contact offset between the commanded and the reached position. We present ExTra (External-Torque Residual Adaptation), which uses this offset to decouple motion from contact: a VLA trained on reached positions predicts where to move from images and language, and a lightweight residual predicts the contact offset from external joint torque, estimated from the robot&#x27;s own joint motion and motor effort. ExTra needs no force sensors, few demonstrations, and no change to the VLA architecture. On four real-robot contact-rich tasks, it more than doubles the success rate of $π_{0.5}$, from 40% to 85%, improves all three VLAs we tested, and carries over to a second robot with a different compliant controller.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>视觉-语言-动作模型（VLA）在视觉引导的操作中已展现出卓越能力，但在插入和按压等富接触任务中仍面临困难，这些任务既取决于机器人移动的位置，也取决于其按压的力度。通常的解决方案是添加力/力矩传感器或触觉皮肤，并将其读数输入策略网络，但这会增加成本和硬件。我们认为力已经蕴含在示教数据中。在柔顺机械臂上，按压意味着指令一个机械臂无法到达的位置，因此示教数据记录了指令位置与到达位置之间的微小接触偏移。我们提出ExTra（外部力矩残差自适应），利用这一偏移将运动与接触解耦：基于到达位置训练的VLA根据图像和语言预测移动方向，而一个轻量级残差模块根据外部关节力矩预测接触偏移，该力矩由机器人自身的关节运动和电机出力估计得到。ExTra无需力传感器、少量示教数据，且不改变VLA架构。在四个真实机器人富接触任务上，它将π_{0.5}的成功率提高一倍以上，从40%提升至85%，改善了所测试的全部三个VLA，并可迁移至采用不同柔顺控制器的第二台机器人。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

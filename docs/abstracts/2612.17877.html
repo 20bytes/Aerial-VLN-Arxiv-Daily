@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>ViewFly: Semantic Viewpoint Goal Planning for Zero-Shot Aerial Vision-and-Language Navigation</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Zero-shot aerial vision-and-language navigation (AVLN) asks a UAV to follow free-form instructions in unseen scenes. Recent methods use vision-language models (VLMs) to locate the target, then fly toward it. However, reaching the target is not the same as observing it. The UAV may stop too close or face away. It may also ignore relations such as ``the left front of the pole&#x27;&#x27;. We argue that the planning goal should be a viewpoint, not an object position. We present \ours, a zero-shot AVLN framework built on \emph{semantic viewpoint goals}. A semantic viewpoint goal holds a viewing position, a terminal yaw, a viewing distance, and a language relation. When the target is visible, \ours samples relation-conditioned viewpoints and scores them by geometry. When the target is not visible, the same representation produces search viewpoints. A viewpoint lifecycle locks the target and calls the VLM only on events, about 6 times per episode. A light planner then flies to the viewpoint and aligns the yaw in one forward pass. The planner is trained only with privileged simulation costs. It needs no language data, no expert trajectories, and no manual labels. We also build \bench, a relation-centric benchmark with viewpoint-aware metrics. Experiments on \bench, UAV-ON, and AerialVLN-S show that \ours achieves the best success rate on all three benchmarks.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>零样本空中视觉语言导航（AVLN）要求无人机在未见场景中遵循自由形式的指令。近期方法使用视觉语言模型（VLM）定位目标，然后朝其飞行。然而，到达目标并不等同于观察到目标。无人机可能停得太近或背对目标，也可能忽略诸如“杆子的左前方”等关系。我们认为规划目标应该是一个视点，而非物体位置。我们提出\ours，一个基于\emph{语义视点目标}的零样本AVLN框架。语义视点目标包含观察位置、终端偏航角、观察距离和语言关系。当目标可见时，\ours采样关系条件视点并根据几何进行评分。当目标不可见时，相同的表示生成搜索视点。视点生命周期锁定目标并仅在事件发生时调用VLM，每个回合约6次。随后一个轻量规划器在一次前向传播中飞向视点并对齐偏航角。该规划器仅使用特权仿真代价进行训练，不需要语言数据、专家轨迹或人工标注。我们还构建了\bench，一个具有视点感知指标的以关系为中心的基准。在\bench、UAV-ON和AerialVLN-S上的实验表明，\ours在所有三个基准上均取得了最佳成功率。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

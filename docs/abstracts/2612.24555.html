@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>RSSS: Real-to-Sim-to-Swarm for Scalable Vision-Only Elastic Formation Navigation</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Navigating cluttered, changing workspaces requires robot teams to preserve formation while allowing each member to detour autonomously when its nominal position is blocked. Map-based pipelines depend on range sensors and frequent remapping, whereas learning-based visual methods struggle with multi-robot data scarcity, occlusion-induced tracking loss, and poor team-size scaling. We present RSSS, a strictly vision-only Real-to-Sim-to-Swarm framework for scalable elastic formation navigation. Offline, an editable 3D Gaussian Splatting (3DGS) digital twin randomizes obstacle layouts with consistent visual rendering and collision physics for batched multi-agent training. Online, an independent monocular leader guides modular triangular follower units that infer local traversability and inter-robot relative poses from shared visual features without requiring direct line of sight. A single shared policy trained with safe MAPPO coordinates autonomous detours and formation recovery, paired with a direction-preserving cascade brake that resolves peer conflicts solely through speed modulation. Across 678 simulated closed-loop trials, one frozen policy achieves 79.4% success(80.0% on held-out blind layouts, 93.8% on unseen 3D assets) and generalizes zero-shot up to 9 robots.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>在杂乱且动态变化的工作空间中导航，要求机器人团队在保持编队的同时，允许每个成员在其标称位置受阻时自主绕行。基于地图的流程依赖测距传感器和频繁重定位，而基于学习的视觉方法则面临多机器人数据稀缺、遮挡导致的跟踪丢失以及团队规模扩展性差等问题。我们提出RSSS，一种严格纯视觉的“从真实到仿真再到集群”框架，用于可扩展的弹性编队导航。离线阶段，可编辑的三维高斯泼溅（3DGS）数字孪生随机化障碍物布局，并提供一致的视觉渲染与碰撞物理，以支持批量多智能体训练。在线阶段，一个独立的单目领航者引导模块化三角形跟随单元，后者从共享视觉特征中推断局部可通行性和机器人间相对位姿，无需直接视线。一个使用安全MAPPO训练的单一共享策略协调自主绕行与编队恢复，并结合保持方向的级联制动器，仅通过速度调制解决同伴冲突。在678次仿真闭环试验中，一个冻结策略达到79.4%的成功率（在留出的盲布局上为80.0%，在未见过的3D资产上为93.8%），并实现零样本泛化至多达9个机器人。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

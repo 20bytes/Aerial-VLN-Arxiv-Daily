@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>LOGIC+: LiDAR-Only Geometric-Intensity Confidence Grids for Drivable Area Estimation</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Autonomous vehicles today rely on high-definition maps for navigation and scene understanding. The creation and maintenance of these maps are costly processes that raise the entry bar for the deployment of autonomous driving technologies in the real world. A potential solution to this problem is estimating the drivable area in real time, a capability made possible by recent advancements in sensor technology and particularly relevant for complex urban environments. LiDAR-only methods for detecting drivable area are scarce and typically appear in fusion frameworks with other sensor technologies. Nevertheless, the optimization of single-sensor modalities coupled with flexible fusion solutions are key to unlock the dependencies on high-definition maps that navigation systems have nowadays. In this work we propose LOGIC+: a LiDAR-Only Geometric-Intensity Confidence Grids drivable area estimation algorithm. The approach leverages both local and non-local geometric features of point clouds, using non-parametric techniques for intensity analysis. These features are treated as individual drivability estimations and computed with confidence maps that allow for intelligent fusion in a Linear-Opinion Pool. The fused drivability proposals are combined with occupancy information and input into a Dynamic Occupancy Grid to handle moving obstacles in the environment. The proposed method is tested in the Waymo Open Dataset which includes diverse urban driving scenes where is able to match the performance of state-of-the-art approaches without training or case-by-case parameter tuning.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>当今自动驾驶汽车依赖高精地图进行导航和场景理解。这些地图的创建和维护成本高昂，提高了自动驾驶技术在实际世界中部署的门槛。解决该问题的一个潜在方案是实时估计可行驶区域，传感器技术的最新进展使这一能力成为可能，并且对于复杂城市环境尤为重要。仅使用激光雷达的可行驶区域检测方法很少，通常出现在与其他传感器技术融合的框架中。然而，单传感器模态的优化与灵活融合方案相结合，是解锁当前导航系统对高精地图依赖的关键。在这项工作中，我们提出了LOGIC+：一种仅使用激光雷达的几何-强度置信网格可行驶区域估计算法。该方法利用点云的局部和非局部几何特征，使用非参数技术进行强度分析。这些特征被视为单独的可行驶性估计，并通过置信图进行计算，从而允许在线性意见池中进行智能融合。融合后的可行驶性提议与占据信息相结合，并输入到动态占据网格中以处理环境中的移动障碍物。所提出的方法在Waymo开放数据集上进行了测试，该数据集包含多样的城市驾驶场景，该方法无需训练或逐例参数调优即可达到最先进方法的性能。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>
