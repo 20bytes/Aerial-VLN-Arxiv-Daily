@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>WAM Beats VLA on Most Tasks in a Controlled Comparison</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa, with 20 ties, and achieves higher overall success on all three benchmarks. Under perturbations, it wins 29 of 40 tasks on LIBERO-Plus and 32 of 40 on LIBERO-Pro, and its lead in overall success grows from 1.05 percentage points on LIBERO to 6.43 and 9.08, respectively. Across four real-world tasks, W-WAM completes 78% of standard trials versus 72% for Q-VLA, and 40% versus 26.67% with distractors. The gap also widens with more data: on RoboCasa, doubling the demonstrations while halving the epochs raises W-WAM success from 60.25% to 64.92%, while Q-VLA declines from 57.25% to 51.50%. The advantage comes from video supervision: it raises success by 10.65-16.00 points across six benchmark and data-scale settings, and without it W-WAM trails Q-VLA in all six. Letting W-WAM&#x27;s action expert also attend to future video tokens during both training and inference adds a further 0.50-4.67 points over standard W-WAM. Code repository: https://github.com/iPPLab/WAM-vs-VLA</p>
+      <h2>摘要 (ZH)</h2>
+      <p>视觉-语言-动作模型（VLA）与世界动作模型（WAM）之间的比较通常混杂了预训练骨干网络、动作专家和训练数据的差异。我们基于两个规模相当的预训练骨干网络——Qwen3-VL-8B和Wan2.2-TI2V-5B及其冻结的5.7B UMT5-XXL文本编码器——提出了一项受控比较。我们为每个骨干网络配备一个独立训练的、参数量为638M且设计相同的流匹配动作专家，并在相同的机器人演示数据和训练计划上训练所得策略Q-VLA和W-WAM。遵循Fast-WAM，W-WAM仅在训练期间预测未来帧，因此两种策略在推理时均直接从当前观测生成动作。W-WAM在大多数任务上击败Q-VLA：在LIBERO、RoboTwin和RoboCasa上，它在114个任务中赢得62个，平局20个，并在所有三个基准上取得更高的总体成功率。在扰动下，它在LIBERO-Plus的40个任务中赢得29个，在LIBERO-Pro的40个任务中赢得32个，其总体成功率领先优势从LIBERO上的1.05个百分点分别增长至6.43和9.08个百分点。在四个真实世界任务中，W-WAM完成78%的标准试验，而Q-VLA为72%；在存在干扰物时，分别为40%和26.67%。差距还随数据量增加而扩大：在RoboCasa上，将演示数据加倍同时将训练轮数减半，使W-WAM成功率从60.25%提升至64.92%，而Q-VLA则从57.25%下降至51.50%。这一优势源于视频监督：在六种基准和数据规模设置下，它将成功率提高了10.65至16.00个百分点；若没有视频监督，W-WAM在全部六种设置中均落后于Q-VLA。让W-WAM的动作专家在训练和推理期间也能关注未来视频token，可在标准W-WAM基础上再增加0.50至4.67个百分点。代码仓库：https://github.com/iPPLab/WAM-vs-VLA</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

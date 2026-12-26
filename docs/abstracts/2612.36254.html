@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Geo-Omni: Global Context-Awareness for Geometrically Consistent Omnidirectional Stereo Matching</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Omnidirectional stereo matching provides full-surround 360-degree depth perception, which is essential for autonomous driving, robotics, and drone navigation. Existing methods mainly rely on spherical sweeping followed by local cost aggregation with 3D CNNs or convolutional GRUs. However, wide-baseline omnidirectional systems suffer from severe occlusions and ambiguities caused by multiple candidate matches, making reliable depth estimation difficult through local geometric modeling alone. In this paper, we propose Geo-Omni, which introduces a Multi-Level Global Context-Awareness (MGC) module to aggregate long-range, geometrically consistent context across spherical views, yielding globally contextualized representations. Building upon this representation, a dual-evidence recurrent refinement mechanism jointly leverages multi-view consistency evidence derived from geometry-enhanced features and complementary global and local contextual cues for progressive depth estimation. This unified design improves depth coherence in occluded and ambiguous regions. Experiments on five benchmarks demonstrate state-of-the-art accuracy and strong zero-shot generalization.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>全向立体匹配提供全环绕360度深度感知，这对于自动驾驶、机器人和无人机导航至关重要。现有方法主要依赖球面扫描，随后使用3D CNN或卷积GRU进行局部代价聚合。然而，宽基线全向系统存在严重遮挡和由多候选匹配引起的歧义，使得仅通过局部几何建模难以实现可靠的深度估计。本文提出Geo-Omni，引入多级全局上下文感知（MGC）模块，跨球面视图聚合长程、几何一致的上下文，生成全局上下文化表示。基于该表示，双证据循环细化机制联合利用来自几何增强特征的多视图一致性证据以及互补的全局与局部上下文线索，进行渐进式深度估计。这一统一设计改善了遮挡和歧义区域的深度一致性。在五个基准上的实验证明了最先进的精度和强大的零样本泛化能力。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

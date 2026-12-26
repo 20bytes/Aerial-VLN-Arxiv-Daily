@@ -9,7 +9,7 @@
 
 > 🚀 每日自动追踪 **无人机视觉语言导航 (Aerial-VLN)**, **3DGS场景重建与仿真** 和 **具身智能基础模型** 的最新 Arxiv 论文。
 
-## 📅 Updated on 2026.12.21
+## 📅 Updated on 2026.12.26
 <details>
   <summary>点击查看目录 (Table of Contents)</summary>
   <ol>
@@ -23,8 +23,14 @@
 
 |Publish Date (YYYY-MM-DD)|Title|Authors|PDF|HJFY|
 |---|---|---|---|---|
+|**2026-12-24**|**Complexity of Clearance-Constrained Geometric Matching<br>间隙约束几何匹配的复杂性<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.40661.html)**|Damir Hasanspahić Team|[2612.40661](http://arxiv.org/abs/2612.40661)|[HJFY](https://hjfy.top/arxiv/2612.40661v1)|
+|**2026-12-23**|**Code of Conduct: Code-Only Policies for Embodied Urban Navigation<br>行为准则：面向具身城市导航的纯代码策略<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.38342.html)**|Runnan Chen Team|[2612.38342](http://arxiv.org/abs/2612.38342)|[HJFY](https://hjfy.top/arxiv/2612.38342v1)|
+|**2026-12-22**|**Geo-Omni: Global Context-Awareness for Geometrically Consistent Omnidirectional Stereo Matching<br>Geo-Omni：面向几何一致的全向立体匹配的全局上下文感知<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.36254.html)**|Xin Yang Team|[2612.36254](http://arxiv.org/abs/2612.36254)|[HJFY](https://hjfy.top/arxiv/2612.36254v1)|
+|**2026-12-22**|**SkyWard: Learning Visual Lookahead Risk When Local Geometry Fails in UAV-VLN<br>SkyWard：当局部几何失效时学习视觉前瞻风险用于无人机视觉语言导航<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.36200.html)**|Zhuqing Wang Team|[2612.36200](http://arxiv.org/abs/2612.36200)|[HJFY](https://hjfy.top/arxiv/2612.36200v1)|
+|**2026-12-19**|**TriNav-UAV: Benchmarking Task-Dependent Behavior in Aerial Vision-Language Navigation<br>TriNav-UAV：空中视觉语言导航中任务相关行为的基准测试<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.32189.html)**|Chenglu Wen Team|[2612.32189](http://arxiv.org/abs/2612.32189)|[HJFY](https://hjfy.top/arxiv/2612.32189v1)|
+|**2026-12-18**|**AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation<br>AeroDive：将Skydive作为空中视觉语言导航的零样本驾驶员<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.30655.html)**|Wenjun Wu Team|[2612.30655](http://arxiv.org/abs/2612.30655)|[HJFY](https://hjfy.top/arxiv/2612.30655v1)|
 |**2026-12-14**|**Bridging the Reachability-Completion Gap in Active UAV Vision-Language Navigation: A Benchmark and Framework<br>弥合主动无人机视觉语言导航中的可达性-完成性差距：基准与框架<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.22279.html)**|Di Huang Team|[2612.22279](http://arxiv.org/abs/2612.22279)|[HJFY](https://hjfy.top/arxiv/2612.22279v1)|
-|**2026-12-12**|**IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity<br>IndoorUAV-v2：在更大规模与更高保真度下对室内视觉语言无人机导航进行基准测试<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.20084.html)**|Zhouhui Lian Team|[2612.20084](http://arxiv.org/abs/2612.20084)|[HJFY](https://hjfy.top/arxiv/2612.20084v1)|
+|**2026-12-12**|**IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity<br>IndoorUAV-v2：在更大规模和更高保真度下对室内视觉语言无人机导航进行基准测试<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.20084.html)**|Zhouhui Lian Team|[2612.20084](http://arxiv.org/abs/2612.20084)|[HJFY](https://hjfy.top/arxiv/2612.20084v1)|
 |**2026-12-11**|**ViewFly: Semantic Viewpoint Goal Planning for Zero-Shot Aerial Vision-and-Language Navigation<br>ViewFly：面向零样本空中视觉语言导航的语义视点目标规划<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.17877.html)**|Wenbing Tao Team|[2612.17877](http://arxiv.org/abs/2612.17877)|[HJFY](https://hjfy.top/arxiv/2612.17877v1)|
 |**2026-12-10**|**Adaptive Fast-Slow UAV Navigation with Scene Complexity Awareness<br>具有场景复杂度感知的自适应快慢无人机导航<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.16456.html)**|Yue Yao Team|[2612.16456](http://arxiv.org/abs/2612.16456)|[HJFY](https://hjfy.top/arxiv/2612.16456v1)|
 |**2026-12-08**|**AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation<br>AeroWAM：面向长时程空中视觉语言导航的进度感知世界动作模型<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.12981.html)**|Lin Zhao Team|[2612.12981](http://arxiv.org/abs/2612.12981)|[HJFY](https://hjfy.top/arxiv/2612.12981v1)|
@@ -115,12 +121,22 @@
 |**2026-03-10**|**WESPR: Wind-adaptive Energy-Efficient Safe Perception & Planning for Robust Flight with Quadrotors<br>WESPR：面向四旋翼稳健飞行的风适应性能效安全感知与规划<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2603.09194.html)**|Pratap Tokekar Team|[2603.09194](http://arxiv.org/abs/2603.09194)|[HJFY](https://hjfy.top/arxiv/2603.09194v1)|
 |**2026-03-09**|**ViSA-Enhanced Aerial VLN: A Visual-Spatial Reasoning Enhanced Framework for Aerial Vision-Language Navigation<br>ViSA增强型空中视觉语言导航：一种视觉-空间推理增强的空中视觉语言导航框架<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2603.08007.html)**|Chenghao Lin Team|[2603.08007](http://arxiv.org/abs/2603.08007)|[HJFY](https://hjfy.top/arxiv/2603.08007v1)|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ### 📌 3DGS场景重建与仿真
 
 |Publish Date (YYYY-MM-DD)|Title|Authors|PDF|HJFY|
 |---|---|---|---|---|
+|**2026-12-24**|**Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation<br>Group-Splat：用于三维场景分割的射线一致量化高斯特征<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.41358.html)**|Jae-Pil Heo Team|[2612.41358](http://arxiv.org/abs/2612.41358)|[HJFY](https://hjfy.top/arxiv/2612.41358v1)|
+|**2026-12-24**|**PointCRO: Class-Competition Relative Optimization for Point Cloud Segmentation<br>PointCRO：面向点云分割的类竞争相对优化<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.41213.html)**|Yanyan Liang Team|[2612.41213](http://arxiv.org/abs/2612.41213)|[HJFY](https://hjfy.top/arxiv/2612.41213v1)|
+|**2026-12-24**|**AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation<br>AWKN-Mark：面向全身人形机器人移动操作的分阶段基准测试与虚实迁移验证<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.41209.html)**|Xuanyi Li Team|[2612.41209](http://arxiv.org/abs/2612.41209)|[HJFY](https://hjfy.top/arxiv/2612.41209v1)|
+|**2026-12-24**|**C $^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting<br>C$^3$ Splat：用于前馈三维高斯泼溅的因果跨视图压缩<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.41138.html)**|Lei Liu Team|[2612.41138](http://arxiv.org/abs/2612.41138)|[HJFY](https://hjfy.top/arxiv/2612.41138v1)|
+|**2026-12-24**|**COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback<br>COLD：利用LLM和人类反馈纠正强化学习中的开环灵巧轨迹<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.41132.html)**|Yunlong Dong Team|[2612.41132](http://arxiv.org/abs/2612.41132)|[HJFY](https://hjfy.top/arxiv/2612.41132v1)|
+|**2026-12-24**|**AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping<br>AdaFF-SLAM：基于自适应前馈建图的稠密单目SLAM<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.41073.html)**|Junxiang Pang Team|[2612.41073](http://arxiv.org/abs/2612.41073)|[HJFY](https://hjfy.top/arxiv/2612.41073v1)|
+|**2026-12-24**|**SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation<br>SplatWorlds：利用3D高斯泼溅世界模型扩展视觉环境多样性以实现可泛化机器人操作<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.40948.html)**|Yang Li Team|[2612.40948](http://arxiv.org/abs/2612.40948)|[HJFY](https://hjfy.top/arxiv/2612.40948v1)|
+|**2026-12-24**|**Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery<br>语义-ATDOM：基于无人机影像的开放词汇语义主动TDOM生成<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.40864.html)**|Xin Wang Team|[2612.40864](http://arxiv.org/abs/2612.40864)|[HJFY](https://hjfy.top/arxiv/2612.40864v1)|
+|**2026-12-24**|**Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction<br>自适应多基元泼溅用于三维场景重建<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.40857.html)**|Fernando De la Torre Team|[2612.40857](http://arxiv.org/abs/2612.40857)|[HJFY](https://hjfy.top/arxiv/2612.40857v1)|
+|**2026-12-24**|**LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning<br>LitchiCore：面向任务的物理引擎，用于真实-仿真-真实的机器人学习<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.40699.html)**|Yiming Li Team|[2612.40699](http://arxiv.org/abs/2612.40699)|[HJFY](https://hjfy.top/arxiv/2612.40699v1)|
 |**2026-12-15**|**Orbital eccentricity or detector noise? The case of GW191204_171526<br>轨道偏心率还是探测器噪声？GW191204_171526的案例<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.25082.html)**|Sascha Husa Team|[2612.25082](http://arxiv.org/abs/2612.25082)|[HJFY](https://hjfy.top/arxiv/2612.25082v1)|
 |**2026-12-15**|**Plann3r: Predicting Planning Costs Grounded in 3D<br>Plann3r：基于3D的规划代价预测<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.24826.html)**|Sourav Garg Team|[2612.24826](http://arxiv.org/abs/2612.24826)|[HJFY](https://hjfy.top/arxiv/2612.24826v1)|
 |**2026-12-15**|**Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle<br>Scene2Flow：超越自车的端到端自动驾驶评估<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.24753.html)**|Haotian Shi Team|[2612.24753](http://arxiv.org/abs/2612.24753)|[HJFY](https://hjfy.top/arxiv/2612.24753v1)|
@@ -442,12 +458,22 @@
 |**2026-04-09**|**MotionScape: A Large-Scale Real-World Highly Dynamic UAV Video Dataset for World Models<br>MotionScape：面向世界模型的大规模真实世界高动态无人机视频数据集<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2604.07991.html)**|Lei Wang Team|[2604.07991](http://arxiv.org/abs/2604.07991)|[HJFY](https://hjfy.top/arxiv/2604.07991v1)|
 |**2026-04-09**|**Generative 3D Gaussian Splatting for Arbitrary-ResolutionAtmospheric Downscaling and Forecasting<br>基于生成式三维高斯泼溅的任意分辨率大气降尺度与预报<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2604.07928.html)**|Lei Bai Team|[2604.07928](http://arxiv.org/abs/2604.07928)|[HJFY](https://hjfy.top/arxiv/2604.07928v1)|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ### 📌 具身智能基础模型与数据
 
 |Publish Date (YYYY-MM-DD)|Title|Authors|PDF|HJFY|
 |---|---|---|---|---|
+|**2026-12-24**|**Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions<br>基础模型时代对场景图的再思考：从视觉关系到世界状态抽象<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.41457.html)**|Hao Fei Team|[2612.41457](http://arxiv.org/abs/2612.41457)|[HJFY](https://hjfy.top/arxiv/2612.41457v1)|
+|**2026-12-24**|**WorldShop: Training-Free Scene Editing for Interactive World Models<br>WorldShop：面向交互式世界模型的免训练场景编辑<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.41455.html)**|Pinar Yanardag Team|[2612.41455](http://arxiv.org/abs/2612.41455)|[HJFY](https://hjfy.top/arxiv/2612.41455v1)|
+|**2026-12-24**|**WAM Beats VLA on Most Tasks in a Controlled Comparison<br>在受控比较中，WAM在大多数任务上击败VLA<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.41454.html)**|Weihao Yu Team|[2612.41454](http://arxiv.org/abs/2612.41454)|[HJFY](https://hjfy.top/arxiv/2612.41454v1)|
+|**2026-12-24**|**Motion World Models for Robot Control<br>用于机器人控制的运动世界模型<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.41448.html)**|Michael S. Ryoo Team|[2612.41448](http://arxiv.org/abs/2612.41448)|[HJFY](https://hjfy.top/arxiv/2612.41448v1)|
+|**2026-12-24**|**Strongly Language-Centric Causal World Models<br>强语言中心因果世界模型<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.41447.html)**|Gordon Wetzstein Team|[2612.41447](http://arxiv.org/abs/2612.41447)|[HJFY](https://hjfy.top/arxiv/2612.41447v1)|
+|**2026-12-24**|**Learning to Trade Efficiently with Financial World Models<br>学习高效交易：基于金融世界模型<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.41421.html)**|Randall Balestriero Team|[2612.41421](http://arxiv.org/abs/2612.41421)|[HJFY](https://hjfy.top/arxiv/2612.41421v1)|
+|**2026-12-24**|**GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents<br>GroundedRUA：面向长时程机器人使用代理的局部物理接地<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.41331.html)**|Yaochu Jin Team|[2612.41331](http://arxiv.org/abs/2612.41331)|[HJFY](https://hjfy.top/arxiv/2612.41331v1)|
+|**2026-12-24**|**SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model<br>SocietyFold：基于社会世界模型的自适应多尺度模拟<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.41259.html)**|Ying Li Team|[2612.41259](http://arxiv.org/abs/2612.41259)|[HJFY](https://hjfy.top/arxiv/2612.41259v1)|
+|**2026-12-24**|**Spatial World Model: Spatially Structured Latent Dynamics and Planning<br>空间世界模型：空间结构化潜在动力学与规划<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.41156.html)**|Yezhou Yang Team|[2612.41156](http://arxiv.org/abs/2612.41156)|[HJFY](https://hjfy.top/arxiv/2612.41156v1)|
+|**2026-12-24**|**World2Code: Rethinking the Role of Video Diffusion in Code World Models<br>World2Code：反思视频扩散在代码世界模型中的作用<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.41084.html)**|Chi Zhang Team|[2612.41084](http://arxiv.org/abs/2612.41084)|[HJFY](https://hjfy.top/arxiv/2612.41084v1)|
 |**2026-12-15**|**Tour the World Using Internet Photos<br>用互联网照片环游世界<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.25140.html)**|Jia-Bin Huang Team|[2612.25140](http://arxiv.org/abs/2612.25140)|[HJFY](https://hjfy.top/arxiv/2612.25140v1)|
 |**2026-12-15**|**RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents<br>RoboRSIBench：具身智能体递归自我改进基准测试<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.25122.html)**|Yao Mu Team|[2612.25122](http://arxiv.org/abs/2612.25122)|[HJFY](https://hjfy.top/arxiv/2612.25122v1)|
 |**2026-12-15**|**World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration<br>面向配电网恢复的自主移动储能世界模型规划<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2612.25117.html)**|Chen Chen Team|[2612.25117](http://arxiv.org/abs/2612.25117)|[HJFY](https://hjfy.top/arxiv/2612.25117v1)|
@@ -774,7 +800,7 @@
 |**2026-04-09**|**Harnessing Embodied Agents: Runtime Governance for Policy-Constrained Execution<br>驾驭具身智能体：面向策略约束执行的运行时治理<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2604.07833.html)**|Zhijun Li Team|[2604.07833](http://arxiv.org/abs/2604.07833)|[HJFY](https://hjfy.top/arxiv/2604.07833v1)|
 |**2026-04-09**|**Learning Without Losing Identity: Capability Evolution for Embodied Agents<br>学习而不失身份：具身智能体的能力进化<br>[摘要](https://20bytes.github.io/Awesome-Aerial-VLN-Arxiv-Daily/abstracts/2604.07799.html)**|Zhijun Li Team|[2604.07799](http://arxiv.org/abs/2604.07799)|[HJFY](https://hjfy.top/arxiv/2604.07799v1)|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/20bytes/Awesome-Aerial-VLN-Arxiv-Daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/20bytes/Awesome-Aerial-VLN-Arxiv-Daily/graphs/contributors

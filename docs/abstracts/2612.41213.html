@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>PointCRO: Class-Competition Relative Optimization for Point Cloud Segmentation</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Current regularization methods for point cloud segmentation typically rely on surrogate objectives defined over feature geometry or output distributions. Our diagnostics show that improvements in these objectives do not consistently translate into higher segmentation accuracy, motivating explicit modeling of point-wise class competition. We observe that many prediction errors arise from imbalanced competition among the ground-truth class, the most competitive incorrect class (TopWrong), and the remaining classes. To address this issue, we propose PointCRO, a prediction-state-aware fine-tuning framework that combines reward-based output regulation with representation-level regularization. Specifically, Class-Group Relative Optimization (CGRO) formulates each point prediction as a class competition and uses competition-aware relative rewards to rebalance the ground-truth, TopWrong, and remaining classes, directly correcting unfavorable prediction states rather than optimizing generic output statistics. Reward-guided Feature-level Kullback--Leibler (RFKL) regularization transfers these reward-induced preferences to pairwise feature relations, aligning representation structure with the desired competition dynamics and stabilizing the resulting prediction correction. Experiments across multiple benchmarks demonstrate consistent improvements in semantic segmentation performance. Endpoint prediction-transition analyses further show that PointCRO better balances error correction and the preservation of correct predictions, supporting prediction-state-aware class competition as a more direct optimization target and reducing the mismatch between surrogate regularization gains and segmentation improvements.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>当前用于点云分割的正则化方法通常依赖于定义在特征几何或输出分布上的代理目标。我们的诊断分析表明，这些目标的改进并不能始终转化为更高的分割精度，这促使我们对逐点类别竞争进行显式建模。我们观察到，许多预测错误源于真实类别、最具竞争力的错误类别（TopWrong）以及其余类别之间不平衡的竞争。为解决这一问题，我们提出了PointCRO，一种预测状态感知的微调框架，它将基于奖励的输出调节与表示层面的正则化相结合。具体而言，类组相对优化（CGRO）将每个点的预测建模为类别竞争，并使用竞争感知的相对奖励来重新平衡真实类别、TopWrong和其余类别，直接纠正不利的预测状态，而非优化通用的输出统计量。奖励引导的特征级Kullback--Leibler（RFKL）正则化将这些由奖励诱导的偏好迁移到成对特征关系上，使表示结构与期望的竞争动态对齐，并稳定由此产生的预测纠正。在多个基准上的实验表明，语义分割性能得到了持续提升。端点预测转移分析进一步表明，PointCRO更好地平衡了错误纠正与正确预测的保持，支持将预测状态感知的类别竞争作为更直接的优化目标，并减小了代理正则化收益与分割改进之间的不匹配。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

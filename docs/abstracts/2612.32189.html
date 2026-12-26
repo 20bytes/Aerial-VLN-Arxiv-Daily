@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>TriNav-UAV: Benchmarking Task-Dependent Behavior in Aerial Vision-Language Navigation</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Indoor aerial Vision-and-Language Navigation (Aerial VLN) is a fundamental capability for autonomous drones operating in complex 3D environments. It encompasses three distinct tasks: Category ObjectNav (CatON), Instance ObjectNav (InsON), and Route-following VLN (RfVLN). The same object may play different roles across these tasks, leading to different navigation decisions. However, existing benchmarks typically evaluate these tasks independently in different scenes, making it difficult to disentangle the effects of target semantics from those of scene variations on agent actions. To address this limitation, we introduce TriNav-UAV, a unified benchmark connecting the three tasks through paired trajectories. It provides synchronized front-view RGB-D and omnidirectional LiDAR observations with trajectory-aligned object-state associations. By matching scenes and initial poses across tasks, TriNav-UAV isolates how changing object semantics influence agent actions while physical conditions remain fixed. Behavioral evaluations reveal that agents can identify targets under different task requirements, yet struggle to translate target recognition into task-appropriate navigation decisions. To address this gap, we further introduce HOVER, a framework that leverages complementary RGB-D and LiDAR to derive task-conditioned spatial evidence priors that guide navigation policies. Extensive experiments on unseen scenes show that HOVER improves navigation performance across different architectures. The code and dataset will be publicly released.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>室内空中视觉与语言导航（Aerial VLN）是自主无人机在复杂三维环境中运行的一项基本能力。它涵盖三种不同的任务：类别目标导航（CatON）、实例目标导航（InsON）和路线跟随视觉语言导航（RfVLN）。同一物体在这些任务中可能扮演不同角色，从而导致不同的导航决策。然而，现有基准通常在不同场景中独立评估这些任务，难以将目标语义的影响与场景变化对智能体行为的影响区分开来。为解决这一局限，我们提出了TriNav-UAV，这是一个通过配对轨迹将三种任务联系起来的统一基准。它提供同步的前视RGB-D和全向LiDAR观测，并具有轨迹对齐的物体状态关联。通过在不同任务间匹配场景和初始位姿，TriNav-UAV能够在物理条件保持不变的情况下，分离出改变物体语义如何影响智能体行为。行为评估表明，智能体能够在不同任务要求下识别目标，但难以将目标识别转化为符合任务要求的导航决策。为弥补这一差距，我们进一步提出了HOVER框架，该框架利用互补的RGB-D和LiDAR来推导任务条件化的空间证据先验，以指导导航策略。在未见场景上的大量实验表明，HOVER在不同架构上均能提升导航性能。代码和数据集将公开发布。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

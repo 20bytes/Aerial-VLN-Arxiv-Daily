@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation</h1>
+      <h2>Abstract (EN)</h2>
+      <p>3D scene segmentation aims to assign consistent instance labels to each element of a 3D representation, enabling applications like scene editing. Recent approaches built on 3D Gaussian Splatting (3DGS) achieve this by augmenting each Gaussian with a learnable feature vector. Since obtaining consistent instance annotations across multiple views is costly, these approaches commonly rely on 2D pseudo-labels from zero-shot tracking models to supervise Gaussian features and lift 2D instance identities into 3D representations. However, these pseudo-labels are not guaranteed to be consistent across views: the same object can be assigned different instance IDs, particularly at occlusions and viewpoint transitions. Under conflicting supervision, Gaussian features struggle to converge to a single instance representation. Moreover, $α$-blending poses a challenge at the pixel level: when different Gaussian features are blended along a ray, the weighted aggregation produces less discriminative pixel representations. To address these issues, we propose Group-Splat, which quantizes each Gaussian feature vector to its nearest prototype in a learnable codebook, with an orthogonality constraint to preserve discriminative power, forcing every Gaussian to commit to a single group rather than converging to intermediate representations. Moreover, beyond the Gaussian level, we also address pixel feature degradation by encouraging Gaussians along a ray to share the same group, reducing feature mixing during rendering. Finally, a noise-robust objective stabilizes training against imperfect pseudo-labels. Our experiments demonstrate that Group-Splat achieves state-of-the-art performance through its robustness to noisy pseudo-label supervision.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>三维场景分割旨在为三维表示的每个元素分配一致的实例标签，从而支持场景编辑等应用。近期基于三维高斯泼溅（3DGS）的方法通过为每个高斯增强可学习特征向量来实现这一目标。由于在多视角下获取一致的实例标注成本高昂，这些方法通常依赖零样本跟踪模型生成的二维伪标签来监督高斯特征，并将二维实例身份提升至三维表示。然而，这些伪标签无法保证跨视角的一致性：同一对象可能被分配不同的实例ID，尤其是在遮挡和视角转换处。在冲突监督下，高斯特征难以收敛到单一的实例表示。此外，α混合在像素层面也带来挑战：当不同高斯特征沿射线混合时，加权聚合会产生判别性较差的像素表示。为解决这些问题，我们提出Group-Splat，它将每个高斯特征向量量化到可学习码本中最近的原型，并施加正交约束以保持判别能力，迫使每个高斯承诺于单一分组而非收敛到中间表示。此外，除高斯层面外，我们还通过鼓励沿射线的高斯共享同一分组来缓解像素特征退化，减少渲染过程中的特征混合。最后，一个抗噪目标函数稳定了训练，使其对不完美伪标签具有鲁棒性。实验表明，Group-Splat通过对噪声伪标签监督的鲁棒性实现了最先进的性能。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Strongly Language-Centric Causal World Models</h1>
+      <h2>Abstract (EN)</h2>
+      <p>World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today&#x27;s video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is a more effective way than pixels for a world model to handle cause and effect, we push language centricity along both dimensions: every few frames, a language model generates the next dense state, a fine-grained description that tries to capture as much as possible, and a flow-matching video generator acts only as a renderer for whatever the text leaves out. The two share attention over the interleaved history and are trained jointly, narrowing the information gap between text and video. We evaluate on the two central challenges of world models, rollout stability (drifting) and memory, and find that this strongly language-centric design greatly improves both.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>世界模型预测给定动作、指令或目标时场景如何演进。这种演进很大程度上可以有效地用文本建模，然而当今的视频世界模型大多仅将语言用作浅层提示或每个片段只写一次的计划。我们从两个维度定义语言中心性：语言粒度（以每帧文本词元和文本更新频率衡量）和语言集成度（语言模型与视频生成器协同工作的紧密程度）。我们认为，对于世界模型处理因果而言，语言比像素更有效，因此沿这两个维度推进语言中心性：每隔几帧，语言模型生成下一个密集状态——一种试图尽可能捕捉更多信息的细粒度描述——而流匹配视频生成器仅作为渲染器，渲染文本未涵盖的内容。二者在交错的历史上共享注意力并联合训练，从而缩小文本与视频之间的信息鸿沟。我们在世界模型的两个核心挑战——展开稳定性（漂移）和记忆——上进行评估，发现这种强语言中心设计大幅改善了这两方面。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

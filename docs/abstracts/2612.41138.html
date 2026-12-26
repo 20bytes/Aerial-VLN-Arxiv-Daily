@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Recent feed-forward 3D Gaussian Splatting (3DGS) compression methods achieve substantial rate-distortion gains over directly compressing large sets of unordered Gaussian primitives by coding multi-view intermediate features. However, these view-wise latent streams are still entropy-coded independently, underexploiting cross-view redundancy and its strong dependence on inter-view geometry. To address this, we introduce C$^3$Splat, a Causal Cross-view Compression framework for feed-forward 3DGS, in which each view&#x27;s entropy model is conditioned on previously decoded views and decoder-available geometry. C$^3$Splat aligns decoded reference features to the current view using predicted depth and camera geometry, adaptively aggregates references according to spatial reliability, and combines the resulting cross-view condition with the existing single-view hierarchical prior to refine the probability distribution used for arithmetic coding. On the 8-view DL3DV-Benchmark, C$^3$Splat achieves a PSNR BD-rate of $-21.26\%$ over CodecSplat. We further find that bitrate savings are strongly correlated with geometric view overlap and increase with the number of input views. These results establish cross-view causal entropy modeling as an effective mechanism for exploiting cross-view redundancy toward more compact feed-forward 3DGS representations.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>近期前馈三维高斯泼溅（3DGS）压缩方法通过编码多视图中间特征，相较于直接压缩大量无序高斯基元集合，实现了显著的率失真增益。然而，这些逐视图的潜在流仍被独立地进行熵编码，未能充分利用跨视图冗余及其对视图间几何的强依赖性。为解决这一问题，我们提出了C$^3$Splat，一种用于前馈3DGS的因果跨视图压缩框架，其中每个视图的熵模型以先前已解码视图和解码器可用的几何信息为条件。C$^3$Splat利用预测深度和相机几何将已解码的参考特征对齐到当前视图，根据空间可靠性自适应聚合参考特征，并将所得的跨视图条件与现有的单视图分层先验相结合，以细化用于算术编码的概率分布。在8视图DL3DV-Benchmark上，C$^3$Splat相较于CodecSplat取得了$-21.26\%$的PSNR BD-rate。我们进一步发现，比特率节省与几何视图重叠度强相关，并随输入视图数量的增加而增大。这些结果确立了跨视图因果熵建模作为一种有效机制，可用于利用跨视图冗余，从而获得更紧凑的前馈3DGS表示。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

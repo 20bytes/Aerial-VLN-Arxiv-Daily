@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey examines that question for scene graphs extracted at test time to reason or act, and for those used in training. We study scene graphs of images, text, videos, 3D scenes, and 4D sequences, how they represent space and time, and how they support downstream tasks. For each task, we ask whether a scene graph keeps all the information that the task needs, which we call state sufficiency, and how far published experiments show it. For construction, foundation models supply the vocabulary and the commonsense knowledge, whereas associating entities across observations and updating their states remain open. For use, controlled comparisons show that scene graphs contribute to retrieval, question answering, generation, and simulated navigation, and in the few studies that test it, a model that reads the scene graph alone scores lower than one that reads the raw input. The object states that manipulation needs come mostly from annotation or simulators, and no system yet learns to predict how a scene graph that it estimates itself changes under its own actions. For evaluation, existing metrics measure agreement with sparse annotation, and no standard protocol tests consistency across views or the correctness of updates. We conclude that explicit scene graphs remain worth maintaining for content that has to be checked independently of a foundation model, queried over time, edited, or reused across tasks.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>场景图最初被引入以描述图像中的物体及其相互关系。此后，研究者将其扩展到从多视角观察的环境、随时间变化的场景，以及具身智能体进行规划和行动的状态。多模态基础模型经过训练，无需显式场景图即可回答关于物体、属性及其关系的问题，因此显式场景图何时值得构建尚不明确。本综述针对在测试时提取以用于推理或行动的场景图，以及用于训练的场景图，考察了这一问题。我们研究了图像、文本、视频、3D场景和4D序列的场景图，它们如何表示空间和时间，以及如何支持下游任务。对于每项任务，我们追问场景图是否保留了任务所需的全部信息——我们称之为状态充分性——以及已发表的实验在多大程度上证明了这一点。在构建方面，基础模型提供了词汇和常识知识，而跨观测关联实体并更新其状态仍是未解问题。在使用方面，受控比较表明场景图对检索、问答、生成和模拟导航有所贡献，而在少数测试这一点的研究中，仅读取场景图的模型得分低于读取原始输入的模型。操作所需的对象状态主要来自标注或模拟器，目前尚无系统学会预测其自行估计的场景图在自身动作下如何变化。在评估方面，现有指标衡量与稀疏标注的一致性，尚无标准协议测试跨视角的一致性更新的正确性。我们得出结论：对于需要独立于基础模型进行检查、随时间查询、编辑或跨任务复用的内容，显式场景图仍然值得维护。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

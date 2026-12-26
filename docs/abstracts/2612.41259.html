@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions can improve collective forecasts, yet accurate social simulation does not require reasoning about every individual. We introduce SocietyFold, which preserves individual interactions while adapting the scale of prediction. We train a unified social world model using Cross-Scale Social Reasoning (CSSR), a bottom-up approach that aggregates individual actions into group and population counts. During top-down inference, collective forecasts guide selective reasoning about who acts. We build TRACE-TREE from public social media records, linking 10,000 information cascades to a network of 22.1 million accounts. Joint fine-tuning outperforms single-scale training at all three scales. Under individual inference, our trained model, SocietyFold-4B, reduces mean absolute error (MAE) in next-generation share counts by 29.4% relative to the best zero-shot result among nine general-purpose LLMs. Across all 11 topics and five language groups, SocietyFold achieves lower prediction error than two efficient simulation baselines using the same model. By switching from individual to adaptive inference, we reduce MAE in final cascade size by 61% and token consumption by 93.4%.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>大型语言模型（LLM）是否必须对每个个体进行推理才能准确模拟社会？我们发现，学习预测个体行为可以改善集体预测，但准确的社会模拟并不需要对每个个体进行推理。我们提出了SocietyFold，它在保留个体交互的同时自适应调整预测尺度。我们使用跨尺度社会推理（CSSR）训练了一个统一的社会世界模型，这是一种自下而上的方法，将个体行为聚合为群体和总体计数。在自顶向下的推理过程中，集体预测引导对谁采取行动的选择性推理。我们从公开社交媒体记录构建了TRACE-TREE，将10,000个信息级联与一个包含2210万个账户的网络关联起来。联合微调在全部三个尺度上均优于单尺度训练。在个体推理下，我们训练的模型SocietyFold-4B将下一代分享计数的平均绝对误差（MAE）相对于九个通用LLM中最佳零样本结果降低了29.4%。在全部11个主题和五个语言群体中，SocietyFold的预测误差低于使用同一模型的两种高效模拟基线。通过从个体推理切换到自适应推理，我们将最终级联大小的MAE降低了61%，并将token消耗降低了93.4%。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>
