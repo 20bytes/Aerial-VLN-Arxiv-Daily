@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Toward Faithful Surgical World Models: Co-Evolving State and Video via Bidirectional Coupling</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Surgical world models learn environmental dynamics to predict the consequences of surgeons&#x27; actions. Accurate surgical simulation requires precise prediction of instrument motion and tissue deformation, whereas the same scene state may admit diverse visual appearances. To reconcile these distinct modeling requirements, we propose SurgDuo, a surgical world model that decouples scene dynamics from visual appearance through deterministic state regression and conditional video sampling. A hybrid state representation combines explicit instrument masks and scene depth with latent JEPA features to capture complementary geometric and dynamic information. Through bidirectional coupling, the state and video world models co-evolve to maintain consistency between predicted states and generated observations. On clinical recordings, SurgDuo outperforms three public surgical world models across all nine metrics. Compared with its video-only backbone, it improves instrument consistency by 14% and tissue tracking by 25%, while reducing perceptual error by 13%. Across four external datasets, tissue tracking performance nearly doubles without additional training. The learned state further enables controllable generation and integration with physics engines.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>手术世界模型学习环境动力学以预测外科医生动作的后果。准确的手术模拟需要精确预测器械运动和 tissue deformation，而同一 scene state 可能呈现多样的视觉外观。为协调这些不同的建模需求，我们提出 SurgDuo，一种通过确定性状态回归和条件视频采样将场景动力学与视觉外观解耦的手术世界模型。混合状态表示将显式器械掩码和场景深度与潜在 JEPA 特征相结合，以捕获互补的几何和动态信息。通过双向耦合，状态和视频世界模型协同演化，以保持预测状态与生成观察之间的一致性。在临床记录上，SurgDuo 在所有九项指标上均优于三个公开的手术世界模型。与其仅视频骨干相比，它将器械一致性提高了 14%，组织跟踪提高了 25%，同时将感知误差降低了 13%。在四个外部数据集上，无需额外训练，组织跟踪性能几乎翻倍。所学状态进一步支持可控生成以及与物理引擎的集成。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

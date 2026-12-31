@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>When the Robot&#x27;s Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Robot foundation models (RFMs) have made remarkable progress in general-purpose robotic manipulation, yet our empirical analysis shows that such models acquire object-anchored visual shortcuts, driven by the frequent co-occurrence of affordance-rich objects with contact-rich actions in training data. In open-world settings, these objects often appear only as task-irrelevant distractors, capturing attention and degrading manipulation sharply.To address this issue, we introduce COPC (Contact-Object Preference Calibrator), a training-free plug-in for any RFM that redirects robot from contact-object preference to the instructed target, counteracting adverse effect of learned shortcuts, with no retraining required. Specifically, COPC first probes a RFM with semantically inconsistent language prompts and treats the regions that remain highly activated in RFM across all prompts as shortcut candidates, since no instruction alone can account for that activation. Then, semantic grounding of the instruction-referred region supplies the counter-evidence of what the task actually needs. Guided jointly by this candidate saliency and task-grounded evidence, COPC suppresses the biased response and redirects robot from visual shortcuts to task-relevant objects. Experiments on mainstream RFMs, including vision-language-action models (VLAs) and world-action models (WAMs), show that COPC reduces shortcut-driven attention and significantly improves robustness of existing RFMs in simulation and real-world scenes for reliable robot control.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>机器人基础模型（RFMs）在通用机器人操作方面取得了显著进展，然而我们的实证分析表明，此类模型习得了物体锚定的视觉捷径，这是由训练数据中富含可供性的物体与富含接触的动作频繁共现所驱动的。在开放世界环境中，这些物体往往仅作为任务无关的干扰物出现，捕获注意力并急剧降低操作性能。为解决这一问题，我们提出了COPC（接触物体偏好校准器），这是一种无需训练的即插即用模块，适用于任何RFM，可将机器人从接触物体偏好重定向至指令指定的目标，抵消所学捷径的不利影响，且无需重新训练。具体而言，COPC首先用语义不一致的语言提示探测RFM，并将RFM在所有提示下均保持高度激活的区域视为捷径候选，因为没有任何单一指令能够解释该激活。随后，对指令所指区域的语义定位提供了任务实际所需的反证。在此候选显著性与任务定位证据的共同引导下，COPC抑制偏置响应，并将机器人从视觉捷径重定向至任务相关物体。在包括视觉-语言-动作模型（VLAs）和世界-动作模型（WAMs）在内的主流RFMs上的实验表明，COPC减少了捷径驱动的注意力，并显著提升了现有RFMs在仿真和真实场景中的鲁棒性，从而实现可靠的机器人控制。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

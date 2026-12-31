@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Action-conditioned video world models, i.e., world simulators, predict future videos of a robot executing given actions, offering a photorealistic environment for robotic manipulation. However, three limitations remain in existing methods: (1) generated robot motion gradually drifts from the given actions over long horizons; (2) each new embodiment requires a separately fine-tuned model; and (3) the proprioceptive state needed for policy training and evaluation is missing or inaccurate. In contrast, a physics simulator explicitly computes robot kinematics and states for any specified embodiment, naturally compensating for these limitations. To this end, we present Dual-Sim, a world simulator that interlocks a physics simulator with a generative simulator, combining the former&#x27;s kinematic fidelity with the latter&#x27;s visual realism. Specifically, Dual-Sim casts world prediction as a conditional transport from simulated kinematics to the target video and proprioceptive state. This transport is learned by a video-state Mixture-of-Transformers, whose video and state experts exchange features along a shared flow to predict both modalities jointly. We further propose kinematic seeding, which replaces the Gaussian flow source with a noisy inversion of the simulated kinematics, so that the generative simulator refines the robot and completes the scene rather than imagining the future from scratch. Dual-Sim surpasses existing methods in long-horizon action following, zero-shot cross-embodiment generalization, and proprioceptive state accuracy. Closed-loop experiments further demonstrate its utility for real-world policy evaluation and training data generation.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>以动作为条件的视频世界模型（即世界模拟器）可预测机器人执行给定动作的未来视频，为机器人操作提供逼真的环境。然而，现有方法仍存在三个局限：（1）生成的机器人运动在长时域上逐渐偏离给定动作；（2）每种新的本体形态都需要单独微调的模型；（3）策略训练与评估所需的本体感知状态缺失或不准确。相比之下，物理模拟器能够针对任意指定本体显式计算机器人运动学与状态，从而自然弥补这些局限。为此，我们提出 Dual-Sim，一种将物理模拟器与生成模拟器互锁的世界模拟器，结合前者运动学保真度与后者视觉真实感。具体而言，Dual-Sim 将世界预测建模为从模拟运动学到目标视频与本体感知状态的条件传输。该传输由视频-状态混合 Transformer（Mixture-of-Transformers）学习，其视频专家与状态专家沿共享流交换特征，以联合预测两种模态。我们进一步提出运动学播种（kinematic seeding），用模拟运动学的带噪反演替换高斯流源，使生成模拟器对机器人进行细化并补全场景，而非从零想象未来。Dual-Sim 在长时域动作跟随、零样本跨本体泛化以及本体感知状态精度方面均超越现有方法。闭环实验进一步证明了其在真实世界策略评估与训练数据生成中的实用性。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

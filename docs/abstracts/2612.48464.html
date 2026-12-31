@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Successor Targets for Representation Alignment in Decoder-Free World Models</h1>
+      <h2>Abstract (EN)</h2>
+      <p>A representation-learning target commits a world model to a temporal horizon, yet current objectives rarely require latent states to capture structure that stays stable over long timescales: reconstruction and embedding-alignment objectives ground the target in the current frame, and predictive variants look one step ahead or at the individual steps of a short fixed window. However, many embodied tasks are governed by slowly drifting hidden factors, visible only through noisy instantaneous cues. We treat this horizon as an explicit choice for decoder-free world models. Replacing instantaneous embedding alignment with a $γ$-discounted successor-alignment target yields a spectrum of objectives with two familiar endpoints: $γ=0$ recovers the instantaneous R2-Dreamer objective exactly, while the limit $γ\rightarrow 1$ yields a Barlow-Twins form of Slow Feature Analysis. We propose STREAM, which instantiates the interior of this spectrum inside a split RSSM, pairing a fast stream for reactive control with a slow stream that low-passes a bootstrapped successor target into a stable task context. Empirically, STREAM outperforms or matches baselines on most tasks in slow-context DMC and Meta-World, and on standard benchmarks where no slow factor exists, it stays close to R2-Dreamer. Probing analyses show that the split routes the slow context into the slow stream, and that this structure remains more stable throughout multi-step imagination compared to single-horizon baselines.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>表征学习目标决定了世界模型的时间视野，但当前的目标很少要求潜在状态捕捉在长时间尺度上保持稳定的结构：重建和嵌入对齐目标将目标锚定在当前帧，而预测性变体则只展望一步或短固定窗口的各个步骤。然而，许多具身任务由缓慢漂移的隐藏因子所支配，这些因子仅能通过带噪的瞬时线索被观察到。我们将这一视野视为无解码器世界模型的一个显式选择。用 $γ$-折扣后继对齐目标替代瞬时嵌入对齐，可产生一族目标，其包含两个熟悉的端点：$γ=0$ 精确恢复瞬时 R2-Dreamer 目标，而极限 $γ\rightarrow 1$ 则得到 Barlow-Twins 形式的慢特征分析。我们提出 STREAM，它在分裂式 RSSM 内部实例化该谱系的中间区域，将一个用于反应式控制的快速流与一个将自举后继目标低通滤波为稳定任务上下文的慢速流配对。在实验中，STREAM 在慢上下文 DMC 和 Meta-World 的大多数任务上优于或持平于基线，而在不存在慢因子的标准基准上，它保持接近 R2-Dreamer。探测分析表明，分裂结构将慢上下文路由至慢速流，并且与单视野基线相比，该结构在多步想象过程中保持更加稳定。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

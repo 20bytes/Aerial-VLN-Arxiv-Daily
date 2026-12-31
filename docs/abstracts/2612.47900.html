@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>HighVisc-GS: Physics-Aware Simulation of Highly Viscous Materials with 3D Gaussian Splatting</h1>
+      <h2>Abstract (EN)</h2>
+      <p>3D Gaussian Splatting (3DGS) is moving from static reconstruction toward interactive physical simulation, yet visually realistic results are not physically correct. This gap is particularly evident for high-viscosity materials such as honey and dough, which are common in daily life and industry. Their flow and large deformation under external actions, together with state-dependent material properties, make accurate dynamic prediction challenging for existing methods. To this end, we present HighVisc-GS, a physics-aware 3DGS framework for high-viscosity materials. At its core, a shared reference configuration unifies physical simulation and Gaussian appearance updates. For physical simulation, a reference-anchored implicit material point method (MPM) solver preserves material connectivity under large deformation, supporting stable and accurate dynamic prediction across actions and physical states. For Gaussian appearance, adaptive splitting in the same reference configuration creates particle-driven rendering primitives, maintaining visual continuity during deformation. Quantitative physical verification shows that our simulations agree with analytical references and outperform existing Gaussian simulation methods. Using independently measured material properties, HighVisc-GS also closely follows measured fluid spreading in a real-world experiment.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>3D高斯泼溅（3DGS）正从静态重建向交互式物理模拟发展，但视觉上逼真的结果在物理上并不正确。这一差距在高粘度材料（如蜂蜜和面团）上尤为明显，这些材料在日常生活中和工业中都很常见。它们在外力作用下的流动和大变形，以及状态相关的材料属性，使得现有方法难以进行准确的动态预测。为此，我们提出了HighVisc-GS，一个面向高粘度材料的物理感知3DGS框架。其核心是一个共享参考配置，统一了物理模拟和高斯外观更新。在物理模拟方面，一种参考锚定的隐式物质点法（MPM）求解器在大变形下保持材料连通性，支持跨动作和物理状态的稳定且准确的动态预测。在高斯外观方面，同一参考配置中的自适应分裂创建了粒子驱动的渲染基元，在变形过程中保持视觉连续性。定量物理验证表明，我们的模拟与分析参考一致，并优于现有的高斯模拟方法。使用独立测量的材料属性，HighVisc-GS还能紧密跟随真实世界实验中测得的流体扩散。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

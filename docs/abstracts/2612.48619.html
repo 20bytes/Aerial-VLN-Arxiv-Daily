@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed</h1>
+      <h2>Abstract (EN)</h2>
+      <p>World models are often read through their surprise: an observation they failed to predict is taken as news about the world. A robot returning to a room needs exactly this news, but a moved object and a change of daylight, dust or exposure surprise a world model alike. Prediction error says that something is different, not that the world changed. We show that, even in a linear-Gaussian model, training to predict cannot guarantee telling the two apart. In our tests, a large video world model (V-JEPA 2) finds a lighting change more surprising than a moved object once the camera has turned. What separates them is paired supervision, and a robot collects it for free. Each time it opens a drawer or moves an object, its own before/after views show what changed and where. Interaction contrast (IC) adds one term to an action-conditioned patch JEPA. It pushes apart the patches the robot changed and pulls together those it did not, without manual annotations. In held-out simulated houses, IC raises the AUC for &quot;did anything change while I was away?&quot; from 0.54 to 0.77 and beats all seven world-model baselines. On a balanced test where the new view alone carries no answer, only models that combine these pairs with an action-conditioned world model rise above chance (IC 0.64, a supervised loss on the same pairs 0.64). Choosing where to look again by IC&#x27;s residual makes a robot&#x27;s memory more accurate, closing 40% of the gap between random choice and an oracle. The gain carries over to an unseen simulator under darkness and dust (+0.28 AUC over DINOv3), to real kitchen videos (+0.17) and to training on 3,753 real robot episodes (+0.09). A world model&#x27;s surprise is only as meaningful as the pairs it was trained to separate.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>世界模型常常通过其惊讶来解读：一个它未能预测的观测被视为关于世界的新消息。一个回到房间的机器人恰恰需要这种消息，但移动的物体和日光、灰尘或曝光的变化同样会让世界模型感到惊讶。预测误差说明某物不同了，而不是世界变了。我们表明，即使在线性高斯模型中，训练去预测也无法保证区分这两者。在我们的测试中，一个大型视频世界模型（V-JEPA 2）在相机转过后，发现光照变化比移动的物体更令人惊讶。区分它们的是配对监督，而机器人可以免费收集这种监督。每次它打开抽屉或移动物体时，它自己的前后视图就显示了什么变了以及在哪里变了。交互对比（IC）向动作条件化的块JEPA添加了一个项。它将机器人改变的块推开，将未改变的块拉近，无需手动标注。在留出的模拟房屋中，IC将“我不在时是否发生了任何变化？”的AUC从0.54提高到0.77，并击败了所有七个世界模型基线。在一个新视图本身不携带答案的平衡测试中，只有将这些配对与动作条件化世界模型结合的模型才能超过随机水平（IC 0.64，相同配对上的监督损失0.64）。通过IC的残差选择再次查看的位置，使机器人的记忆更准确，弥合了随机选择与预言机之间差距的40%。这一增益延续到黑暗和灰尘下的未见模拟器（比DINOv3的AUC高+0.28）、真实厨房视频（+0.17）以及在3,753个真实机器人回合上的训练（+0.09）。世界模型的惊讶只有在其被训练来区分的配对意义上才有意义。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>
