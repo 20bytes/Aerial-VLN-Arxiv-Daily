@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Online policy distillation transfers manipulation skills from large vision-language-action (VLA) teachers into compact students during interaction, yet flow-matching VLAs suffer from nested drift across two coupled clocks: local errors in the inner continuous-time denoising loop compound across multi-step integration and cascade through the outer physical control loop into state drift and stalled rollouts. We propose FlowTether, an online policy distillation framework that pairs dual-scale continuous supervision with regulated rollout collection without modifying the student architecture or native multi-step sampler. Within each recorded decision, FlowTether matches student and teacher velocities at continuous times sampled uniformly across every Euler interval and complements this with shared-noise full-chain action alignment. Across rounds, cosine-decayed teacher intervention stabilizes early long-horizon rollouts, while causal timeout-tail truncation removes repetitive failed segments. Evaluated autonomously without teacher intervention, FlowTether raises SmolVLA-0.45B from 81.15% to 97.30% on LIBERO, matching the 3.35B $π_{0.5}$ teacher, from 2.534 to 4.514 on unseen CALVIN-D, recovering 95.6% of teacher performance, and from 61.7% to 80.0% across three real-world AgileX Piper tasks. It also scales to SmolVLA-0.24B and reduces peak inference memory by $7.7\times$ to $19.2\times$ with zero deployment overhead.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>在线策略蒸馏在交互过程中将操作技能从大型视觉-语言-动作（VLA）教师迁移至紧凑学生模型，然而流匹配VLA面临两个耦合时钟下的嵌套漂移：内部连续时间去噪循环中的局部误差在多步积分中累积，并通过外部物理控制循环级联为状态漂移和停滞的 rollout。我们提出 FlowTether，一种在线策略蒸馏框架，将双尺度连续监督与受调控的 rollout 采集相结合，且不修改学生架构或原生多步采样器。在每次记录的决策中，FlowTether 在每个欧拉区间内均匀采样的连续时间点上匹配学生与教师的速度，并辅以共享噪声的全链动作对齐。在各轮次之间，余弦衰减的教师干预稳定了早期的长时域 rollout，而因果超时尾部截断则移除了重复的失败片段。在无教师干预的自主评估下，FlowTether 将 SmolVLA-0.45B 在 LIBERO 上从 81.15% 提升至 97.30%，匹配 3.35B 的 $π_{0.5}$ 教师；在未见过的 CALVIN-D 上从 2.534 提升至 4.514，恢复了教师性能的 95.6%；在三个真实世界 AgileX Piper 任务上从 61.7% 提升至 80.0%。它还可扩展至 SmolVLA-0.24B，并将峰值推理内存降低 $7.7\times$ 至 $19.2\times$，且零部署开销。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

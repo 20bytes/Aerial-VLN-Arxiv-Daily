@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>JEPA-Loc: Learning to Track with Fewer Wireless Resources via World Models</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Continuous user equipment (UE) tracking is required by many location-based services in 5G and 6G networks, but transmitting the positioning reference signal (PRS) in every slot occupies a large amount of time-frequency resources. This raises the question of how to allocate the PRS across base stations (BSs) and slots to track the UE with fewer resources. We study this problem where a central controller decides in each slot how many subcarriers each BS uses for the PRS, with the goal of minimizing a weighted sum of the PRS cost and the tracking error. We formulate it as a partially observable Markov decision process and decompose it into an estimation subproblem and a policy optimization subproblem. Since the UE mobility and the site-specific channel are unknown, we propose JEPA-Loc, which learns a world model based on the joint embedding predictive architecture (JEPA). The world model keeps a latent belief state of the UE, from which the position and the tracking error are predicted. The allocation policy is then trained by proximal policy optimization on trajectories imagined by the world model. Ray-tracing simulations show that JEPA-Loc achieves lower tracking errors than the baseline trackers across all considered PRS sizes and requires fewer PRS resources to achieve the same tracking accuracy.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>5G和6G网络中的许多基于位置的服务需要持续的用户设备（UE）跟踪，但在每个时隙中传输定位参考信号（PRS）会占用大量时频资源。这引出了一个问题：如何跨基站（BS）和时隙分配PRS，以更少的资源跟踪UE。我们研究这一问题，其中中央控制器在每个时隙决定每个基站用于PRS的子载波数量，目标是最小化PRS成本与跟踪误差的加权和。我们将其建模为部分可观测马尔可夫决策过程，并分解为估计子问题和策略优化子问题。由于UE移动性和站点特定信道未知，我们提出JEPA-Loc，它基于联合嵌入预测架构（JEPA）学习世界模型。该世界模型维护UE的潜在信念状态，并从中预测位置和跟踪误差。然后，在世界模型想象的轨迹上通过近端策略优化训练分配策略。射线追踪仿真表明，在所有考虑的PRS大小下，JEPA-Loc实现的跟踪误差均低于基线跟踪器，并且达到相同跟踪精度所需的PRS资源更少。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

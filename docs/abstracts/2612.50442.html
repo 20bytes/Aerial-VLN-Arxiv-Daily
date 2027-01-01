@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Beyond Attacker Identification: Robust Collaborative Perception via Benign Adversarial Perturbation</h1>
+      <h2>Abstract (EN)</h2>
+      <p>In collaborative perception, connected vehicles transmit intermediate features to extend their individual sensing ranges and detect occluded objects. Adversarial perturbations to these features can propagate through fusion and degrade object detection. We propose Benign Adversarial Perturbation (BAP), a post-fusion defense that requires neither attacker identification nor a trusted ego feature. A lightweight generator learns bounded residuals from clean and attacked inputs while the detector remains frozen. On V2X-Sim with MeanFusion, BAP improves mAP@50 over No Defense by 37.93--50.15 points under standard attacks across the Include-Ego and Exclude-Ego regimes and by 17.05--57.72 points on four unseen attacks. Under adaptive attacks, BAP achieves 52.95--60.71 mAP@50 across all three attacker-selection regimes, exceeding the ego-only score of 48.82. Experiments on OPV2V and real-world V2V4Real further support applicability. Median V2X-Sim frame latency rises from 33.5 to 34.0 ms.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>在协同感知中，联网车辆传输中间特征以扩展其个体感知范围并检测被遮挡的目标。对这些特征的对抗性扰动可以在融合过程中传播并降低目标检测性能。我们提出了良性对抗扰动（BAP），一种融合后防御方法，既不需要识别攻击者，也不需要可信的自车特征。一个轻量级生成器从干净输入和受攻击输入中学习有界残差，同时检测器保持冻结。在V2X-Sim数据集上使用MeanFusion时，BAP在Include-Ego和Exclude-Ego两种机制下的标准攻击中将mAP@50相比无防御分别提升了37.93至50.15个百分点，并在四种未见攻击上提升了17.05至57.72个百分点。在自适应攻击下，BAP在全部三种攻击者选择机制中达到52.95至60.71的mAP@50，超过了仅使用自车特征的48.82分。在OPV2V和真实世界V2V4Real上的实验进一步支持了其适用性。V2X-Sim帧延迟中位数从33.5毫秒增加到34.0毫秒。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

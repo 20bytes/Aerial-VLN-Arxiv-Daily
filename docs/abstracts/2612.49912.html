@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Driving Through Wildfire Smoke: Closed-Loop Benchmarking and Failure Diagnosis of Vision-Language-Action Models for Autonomous Driving</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Real-world driving data in wildfire smoke are scarce, and testing in these conditions puts drivers at risk. We introduce a closed-loop benchmark in NVIDIA Isaac Sim that pairs clear air with simulated smoke across 18 driving scenarios. These include sharp curves, stalled vehicles, oncoming traffic, and pedestrians. We also generate paired videos with Cosmos-Transfer 2.5. We evaluate seven open driving models and openpilot. Six of the eight systems have a lower Driving Score under smoke, but several failures occur even in clear air. For example, ReCogDrive comes to a near stop without a collision in all 54 clear runs, illustrating how collision counts can conceal premature stalling. To test whether lane information in frozen model representations can improve predicted trajectories, we introduce Lane-Probe Pull (LPP). LPP estimates lateral offset and heading error from hidden states and uses them to correct trajectory curvature. Across 17 scenarios, LPP reduces mean lateral drift for Alpamayo 1.5 by 85.7% in clear air and 83.5% under smoke. For Alpamayo 2 Edge under smoke, drift falls by 62.5%, yet runs with collisions increase from 8 to 24 out of 51. Better lane centering can therefore coincide with more collisions. Code, simulation environments, and a four-camera dataset of 80 driving scenes in clear air and simulated smoke are available at https://github.com/Mi3-Lab/driving-through-weather.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>野火烟雾中的真实驾驶数据稀缺，且在这些条件下进行测试会使驾驶员面临风险。我们引入了一个基于NVIDIA Isaac Sim的闭环基准，在18个驾驶场景中将晴朗空气与模拟烟雾进行配对。这些场景包括急弯、抛锚车辆、对向来车和行人。我们还使用Cosmos-Transfer 2.5生成了配对视频。我们评估了七个开源驾驶模型和openpilot。八个系统中有六个在烟雾条件下的驾驶得分较低，但若干故障即使在晴朗空气中也会发生。例如，ReCogDrive在全部54次晴朗运行中均接近停止而未发生碰撞，这表明碰撞计数可能掩盖过早停车的问题。为了测试冻结模型表征中的车道信息能否改善预测轨迹，我们引入了车道探针牵引（LPP）。LPP从隐藏状态中估计横向偏移和航向误差，并利用它们修正轨迹曲率。在17个场景中，LPP使Alpamayo 1.5的平均横向漂移在晴朗空气中降低了85.7%，在烟雾条件下降低了83.5%。对于烟雾条件下的Alpamayo 2 Edge，漂移降低了62.5%，但发生碰撞的运行次数从51次中的8次增加到24次。因此，更好的车道居中可能与更多碰撞同时出现。代码、仿真环境以及包含80个晴朗空气和模拟烟雾驾驶场景的四摄像头数据集可在https://github.com/Mi3-Lab/driving-through-weather获取。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

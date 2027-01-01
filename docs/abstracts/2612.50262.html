@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>ZYT-MoBoT-0.5: A Generalist Robot Mobility System</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Recent advances in vision-language models have driven substantial progress in embodied navigation, particularly in instruction following and object search. However, specialized navigation models still struggle to interpret complex requests, plan long-horizon tasks and generalize to new environments. To extend the reasoning, planning and tool-use capabilities of general agents from the digital to the physical world, we strengthen spatial understanding and embodied reasoning in large models. We introduce the MoBoT Agent System, in which a mobility agent combines spatial reasoning with real-time motion control to navigate autonomously over long horizons. When needed, a general agent uses external tools to retrieve task-relevant information. We train two vision-language models for the mobility agent, MoBoT 0.5 Flash and MoBoT 0.5 Lite, each capable of navigating independently or collaborating on long-horizon tasks. To train these models, we build a simulation library of approximately 10k indoor and outdoor scenes, introduce interactive features and generate navigation trajectories for different robot embodiments. We supplement the training data with examples from the web and jointly train the models on navigation, spatial reasoning and driving data. MoBoT 0.5 achieves leading results on several navigation benchmarks, combining high success rates with low inference costs and demonstrating strong generalization to real-world out-of-distribution tasks.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>近期视觉语言模型的进展推动了具身导航的显著进步，尤其是在指令跟随和目标搜索方面。然而，专用导航模型在理解复杂请求、规划长时程任务以及泛化到新环境方面仍存在困难。为了将通用智能体的推理、规划和工具使用能力从数字世界扩展到物理世界，我们增强了大模型中的空间理解和具身推理能力。我们提出了MoBoT Agent系统，其中移动智能体将空间推理与实时运动控制相结合，以在长时程内自主导航。在需要时，通用智能体使用外部工具检索任务相关信息。我们为移动智能体训练了两个视觉语言模型：MoBoT 0.5 Flash和MoBoT 0.5 Lite，每个模型都能独立导航或在长时程任务中协作。为了训练这些模型，我们构建了一个包含约1万个室内外场景的仿真库，引入了交互功能，并为不同机器人形态生成了导航轨迹。我们用来自网络的示例补充训练数据，并在导航、空间推理和驾驶数据上联合训练模型。MoBoT 0.5在多个导航基准上取得了领先结果，兼具高成功率和低推理成本，并展现出对真实世界分布外任务的强泛化能力。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

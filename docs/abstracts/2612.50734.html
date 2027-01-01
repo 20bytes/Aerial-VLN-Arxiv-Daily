@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies</h1>
+      <h2>Abstract (EN)</h2>
+      <p>World-action models (WAMs) leverage scenario prediction to provide flow-matching action experts with rich spatiotemporal priors for end-to-end autonomous driving. However, existing WAMs entangle scene conditioning and policy exploration with action-level noise and stochastic transitions, yielding redundant, noise-sensitive world features and limited, inefficient exploration for one-step planners. We train PolarFlow, a one-step planner, with world-guided RL that combines attraction and repulsion in control space. It aggregates multi-view dynamics into compact scene registers and injects these world representations into action generation via asymmetric joint attention and adaptive layer normalization. During training, ExploreNet queries the same registers to guide joint sampling of longitudinal acceleration and yaw rate sequences, generating a group of candidate trajectories per scene for RL. One-step reinforcement flow distillation maps signed advantages derived from intra-group reward differences to a single velocity target. This target jointly updates the world model and planner, steering the policy toward higher-reward maneuvers and away from lower-reward ones. Trained solely on NAVSIM, PolarFlow generates a single trajectory in one step, scoring 93.76 PDMS and 93.00 EPDMS on navtest. It also sets the state of the art in zero-shot planning on nuScenes and in closed-loop driving on HUGSIM and WorldEngine. Code is available at https://github.com/wyh-autonomy/PolarFlow.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>世界-动作模型（WAMs）利用场景预测为流匹配动作专家提供丰富的时空先验，以实现端到端自动驾驶。然而，现有的WAMs将场景条件和策略探索与动作级噪声及随机转移纠缠在一起，导致世界特征冗余且对噪声敏感，并对一步式规划器造成有限且低效的探索。我们通过在世界引导的强化学习中结合控制空间中的吸引与排斥来训练一步式规划器PolarFlow。它将多视角动态聚合为紧凑的场景寄存器，并通过非对称联合注意力和自适应层归一化将这些世界表示注入动作生成过程。在训练期间，ExploreNet查询相同的寄存器以指导纵向加速度和横摆角速度序列的联合采样，为每个场景生成一组候选轨迹用于强化学习。一步式强化流蒸馏将源自组内奖励差异的带符号优势映射到单一速度目标。该目标联合更新世界模型和规划器，引导策略朝向更高奖励的机动并远离较低奖励的机动。仅在NAVSIM上训练，PolarFlow即可一步生成单条轨迹，在navtest上取得93.76 PDMS和93.00 EPDMS。它还在nuScenes的零样本规划以及HUGSIM和WorldEngine的闭环驾驶中达到了最先进水平。代码可在https://github.com/wyh-autonomy/PolarFlow获取。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

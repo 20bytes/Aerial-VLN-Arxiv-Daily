@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>SnakeVLA: A Vision-Language-Action Model for Snake Robots</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Vision-Language-Action (VLA) models for wheeled, legged and aerial robots generally assume a base that carries the camera and follows a velocity command. Snake robots, which can enter narrow spaces in collapsed buildings, have no such base, and their joints swing the camera during locomotion. In this paper, we present SnakeVLA, the first VLA model for snake robots. A vision-language model trained from the low viewpoint of the snake robot finds the target of a natural language instruction in the image of the head camera. The target is expressed with respect to the axis of the whole body, which compensates for the swing of the camera, and a single whole-body policy moves all joints toward it. We also present RubbleRoom, a dataset of 7,198 intact and collapsed indoor scenes with people. In held-out houses of RubbleRoom, SnakeVLA reaches the target person in 64.8% of the trials, compared with 35.1% when the vision-language model is not fine-tuned and 2.9% for the best of four existing vision-language navigation models. SnakeVLA is trained entirely in simulation and is successfully transferred zero-shot to a real snake robot.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>面向轮式、足式和空中机器人的视觉-语言-动作（VLA）模型通常假设有一个承载相机并跟随速度指令的基座。蛇形机器人能够进入坍塌建筑中的狭窄空间，但没有这样的基座，而且其关节在运动过程中会使相机摆动。在本文中，我们提出了SnakeVLA，这是首个面向蛇形机器人的VLA模型。一个从蛇形机器人低视角训练而成的视觉-语言模型在头部相机图像中寻找自然语言指令的目标。目标相对于整个身体的轴线来表示，从而补偿相机的摆动，并由单一全身策略驱动所有关节朝目标运动。我们还提出了RubbleRoom，这是一个包含7,198个有人的完整和坍塌室内场景的数据集。在RubbleRoom的留出房屋中，SnakeVLA在64.8%的试验中到达目标人物，而视觉-语言模型未微调时为35.1%，四种现有视觉-语言导航模型中最佳者为2.9%。SnakeVLA完全在仿真中训练，并成功零样本迁移到真实蛇形机器人上。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

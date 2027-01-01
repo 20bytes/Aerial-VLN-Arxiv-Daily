@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Reversed Action Effects in Driving World Models</h1>
+      <h2>Abstract (EN)</h2>
+      <p>World models for driving are typically trained on logs of expert drivers, and are then used to estimate the outcome of other actions. We show that such a model can learn the effect of an action with the wrong sign, which we refer to as a reversed action effect. A driver brakes when closing in on the car ahead, but a single frame only partly shows this closing speed. The model therefore attributes the effect of the speed to the action, and predicts that braking harder reduces the gap to the car ahead. In a highway simulator, the learned effect after one step is -14 times the true effect. It is also reversed in recorded driving, for a regression on nine datasets and for world models trained on five of them. In the simulator, noise on the actions alone does not correct the sign with a single frame, since the expert also reacts to the changes in speed that it causes. Visible motion alone is not reliable either, since the inputs that show it can reveal most of the next action. With sufficiently strong noise, both together correct the sign for models that predict latents (0.58 times the true effect) or generate images (1.05). This combination also corrects the sign when the noise is added to two of the recorded datasets in replay. Since the prediction error on expert driving does not reveal a reversed effect, world models should also be validated with varied actions. Code, models and data are available at https://github.com/jewelben/reversed-action-effects, and a project page at https://jewelben.vercel.app/reversed-action-effects.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>驾驶世界模型通常基于专家驾驶员日志进行训练，然后用于估计其他动作的结果。我们表明，此类模型可能学到符号错误的动作效应，我们称之为反向动作效应。驾驶员在接近前车时会刹车，但单帧图像只能部分显示这种接近速度。因此，模型将速度效应归因于动作，并预测更用力刹车会减小与前车的间距。在高速公路模拟器中，一步之后学到的效应是真实效应的-14倍。在记录驾驶数据中效应也是反向的，这体现在对九个数据集的回归以及其中五个数据集上训练的世界模型中。在模拟器中，仅对动作添加噪声无法在单帧下纠正符号，因为专家也会对其引起速度变化做出反应。仅靠可见运动也不可靠，因为显示运动的输入可能揭示大部分下一动作。当噪声足够强时，两者结合可以纠正预测潜在变量（真实效应的0.58倍）或生成图像（1.05倍）的模型的符号。这种组合在回放时对两个记录数据集添加噪声也能纠正符号。由于专家驾驶上的预测误差不会揭示反向效应，世界模型还应使用多样化动作进行验证。代码、模型和数据可在https://github.com/jewelben/reversed-action-effects获取，项目页面为https://jewelben.vercel.app/reversed-action-effects。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

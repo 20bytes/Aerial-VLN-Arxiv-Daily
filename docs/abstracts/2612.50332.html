@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Ontology World Models</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Large language model (LLM) agents are increasingly capable of reasoning, tool use, and multi-step task execution, yet their reliability in external environments remains limited by the lack of an explicit, unified representation of the world in which they operate. Existing approaches expose environmental information through prompts, tool descriptions, retrieval, protocols, and experience, leaving the global structure, operational constraints, and boundaries of the agent-accessible world largely implicit.   We introduce Ontology World Models (OWMs), a framework that repositions ontology from a semantic layer for data and knowledge to an explicit model of the agent-accessible world. An OWM organizes world knowledge into three complementary layers: World Vocabulary, World Grammar, and World Semantics, describing existing entities and resources, permitted actions and transitions, and the constraints and meanings governing their use. In particular, OWM makes the boundary of the agent-accessible world explicit, providing a structured basis for determining both what an agent can do and what falls outside its operational scope.   Building on this representation, we develop an OWM-native Agent architecture in which the OWM specifies the operating environment and a dedicated Harness grounds this specification in concrete resources, maintains runtime state, and constrains execution. We further present a framework for automated OWM construction, validation, grounding, continual evolution, and recursive self-improvement. Finally, we extend OWM with a predictive world model for outcome prediction, impact prediction, and trajectory simulation and evaluation, instantiated in economic environments via Economic World Models (EWMs) to generate counterfactual rollouts for decision making before real-world execution.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>大型语言模型（LLM）智能体在推理、工具使用和多步任务执行方面的能力日益增强，然而由于缺乏对其所处环境的显式、统一表示，它们在外部环境中的可靠性仍然有限。现有方法通过提示、工具描述、检索、协议和经验来暴露环境信息，使得智能体可访问世界的全局结构、操作约束和边界在很大程度上保持隐式。我们引入本体世界模型（OWMs），这一框架将本体从数据和知识的语义层重新定位为智能体可访问世界的显式模型。OWM将世界知识组织为三个互补层：世界词汇表、世界语法和世界语义，分别描述现有实体与资源、允许的动作与转换，以及支配其使用的约束和含义。特别地，OWM使智能体可访问世界的边界显式化，为确定智能体能做什么以及什么超出其操作范围提供了结构化基础。基于这一表示，我们开发了一种OWM原生智能体架构，其中OWM指定操作环境，专用Harness将该规范落实到具体资源、维护运行时状态并约束执行。我们进一步提出了一个用于自动OWM构建、验证、落地、持续演化和递归自我改进的框架。最后，我们用预测性世界模型扩展OWM，用于结果预测、影响预测以及轨迹模拟与评估，并通过经济世界模型（EWMs）在经济环境中实例化，以在真实世界执行之前为决策生成反事实推演。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>

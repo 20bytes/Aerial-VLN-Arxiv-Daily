@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); color: #1f2937; min-height: 100vh; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+    .card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 16px; padding: 32px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); }
+    h1 { font-size: 22px; margin: 0 0 16px; color: #111827; line-height: 1.4; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #4b5563; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; display: inline-block; }
+    p { line-height: 1.8; white-space: pre-wrap; font-size: 15px; color: #374151; }
+    a { color: #0ea5e9; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+    a:hover { color: #0284c7; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks</h1>
+      <h2>Abstract (EN)</h2>
+      <p>Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dynamic extensions, provide high visual quality and real-time rendering capabilities, but their deployment over mobile networks remains constrained by large data volumes, reconstruction complexity,and stringent delivery requirements.In this context, compression is essential not only to reduce storage and transmission overhead, but also to enable scalable immersive content delivery under bandwidth and concurrency constraints. This paper presents an end-to-end evaluation of compression-aware delivery strategies for Gaussian-based immersive scene streaming over a free5GC-based 5G/B5G user-plane platform. The evaluation considers application-layer HTTP delivery through the Data Network--UPF--gNB/RAN--UE path and compares compact model-level delivery with expanded sequence delivery, where dynamic scenes are reconstructed as multiple PLY files before transmission.This setup makes it possible to analyze how compression level, delivery format, user-plane forwarding, GTP tunneling, bandwidth availability, and concurrent access affect streaming performance.The results show that delivery format is a dominant factor in end-to-end behavior:compact model-level representations and compressed scene formats reduce transmission overhead, download time, and playback interruptions, whereas expanded reconstructed sequences remain less scalable even under high-bandwidth conditions.These findings demonstrate that efficient immersive scene streaming over 5G/B5G networks requires compression-aware delivery mechanisms that jointly account for representation size, content organization, and user-plane transmission behavior.</p>
+      <h2>摘要 (ZH)</h2>
+      <p>第五代及后五代（5G/B5G）网络上的沉浸式3D场景流传输预计将支持扩展现实、全息通信和交互式体积可视化等高要求应用。基于高斯表示的场景表示方法，包括3D高斯泼溅及其动态扩展，提供了高视觉质量和实时渲染能力，但在移动网络上的部署仍受到大数据量、重建复杂度和严格交付要求的制约。在此背景下，压缩不仅对于降低存储和传输开销至关重要，而且对于在带宽和并发约束下实现可扩展的沉浸式内容交付也必不可少。本文针对基于free5GC的5G/B5G用户面平台上基于高斯的沉浸式场景流传输，提出了压缩感知交付策略的端到端评估。该评估考虑了通过数据网络—UPF—gNB/RAN—UE路径的应用层HTTP交付，并比较了紧凑模型级交付与扩展序列交付，其中动态场景在传输前被重建为多个PLY文件。该设置使得分析压缩级别、交付格式、用户面转发、GTP隧道、带宽可用性和并发访问如何影响流传输性能成为可能。结果表明，交付格式是端到端行为的主导因素：紧凑的模型级表示和压缩场景格式降低了传输开销、下载时间和播放中断，而扩展的重建序列即使在高带宽条件下仍可扩展性较差。这些发现表明，在5G/B5G网络上实现高效的沉浸式场景流传输需要压缩感知的交付机制，该机制需综合考虑表示大小、内容组织和用户面传输行为。</p>
+      <p><a href="../index.html">← Back</a></p>
+    </div>
+  </div>
+</body>
+</html>
